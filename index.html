@@ -330,6 +330,45 @@
     .side .lbl{ display:none; }
     .side .si{ flex:0 0 72%; height:auto; min-height:0; }
   }
+  /* Top Stories slideshow (Dec 2) */
+  .tstories{ background:#07142a; color:var(--ink); padding:28px 0 34px; }
+  .tstories .sh{ color:var(--gold2); } .tstories .sh i{ background:var(--red); } .tstories .sh h2{ color:var(--ink); }
+  .tsday{ font-family:var(--cond); font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--gold2); }
+  .ts{ position:relative; border-radius:12px; overflow:hidden; min-height:340px; background:#0a1a33; touch-action:pan-y; }
+  .tsl{ position:absolute; inset:0; opacity:0; visibility:hidden; transition:opacity .7s, visibility .7s; background:var(--bg); color:var(--ink); display:block; }
+  .tsl.on{ opacity:1; visibility:visible; z-index:1; }
+  .tsg{ position:absolute; right:5%; top:10%; font-family:var(--serif); font-weight:800; font-size:clamp(64px,10vw,140px); color:rgba(246,241,230,.16); line-height:1; }
+  .tsc{ position:absolute; left:0; right:0; bottom:0; padding:30px 36px 62px; }
+  .tsc .kick{ color:var(--gold2); }
+  .tsc h3{ font-family:var(--serif); font-weight:800; font-size:clamp(24px,3.2vw,42px); line-height:1.12; margin:8px 0 10px; max-width:24ch; }
+  .tsc p{ margin:0 0 12px; max-width:60ch; color:rgba(246,241,230,.86); font-size:16px; line-height:1.55; }
+  .tsgo{ display:inline-block; font-weight:700; color:#0a1a33; background:var(--gold2); border-radius:999px; padding:9px 18px; font-size:14px; }
+  .tsnav{ position:absolute; z-index:3; left:0; right:0; bottom:14px; display:flex; align-items:center; justify-content:center; gap:14px; }
+  .tsnav button.tsp, .tsnav button.tsn{ width:36px; height:36px; border-radius:50%; border:1px solid rgba(232,207,138,.6); background:rgba(7,20,42,.6); color:#f6f1e6; font-size:22px; line-height:1; cursor:pointer; }
+  .tsdots{ display:flex; gap:7px; }
+  .tsdots button{ width:24px; height:4px; border:0; border-radius:2px; background:rgba(255,255,255,.35); padding:0; cursor:pointer; }
+  .tsdots button.on{ background:var(--gold2); }
+  @media (max-width:600px){
+    .tstories{ padding:20px 0 24px; }
+    .ts{ min-height:400px; }
+    .tsc{ padding:22px 20px 64px; } .tsc h3{ font-size:24px; } .tsc p{ font-size:15.5px; }
+    .tsg{ font-size:60px; top:14px; right:18px; }
+  }
+  /* Urban League flyer + tech center concept picture (Dec 2) */
+  .tsi{ position:absolute; z-index:1; right:36px; top:22px; height:calc(100% - 44px); width:auto; object-fit:contain; border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,.45); }
+  .tsl.pic .tsc{ padding-right:300px; z-index:2; }
+  .flyer{ background:#4a1230 url(https://i0.wp.com/urbanleague.org/wp-content/uploads/2026/08/25AB-Save-the-Date.jpg?w=900&ssl=1) 50% 0 / cover no-repeat; }
+  .spot .big.flyerbig{ background:#2a0d1f url(https://i0.wp.com/urbanleague.org/wp-content/uploads/2026/08/25AB-Save-the-Date.jpg?w=900&ssl=1) center / contain no-repeat; min-height:520px; }
+  .cpt{ background:#0a1a33 url(tech-center-concept.jpg) 50% 50% / cover no-repeat; }
+  .cnote{ position:absolute; z-index:2; left:14px; top:14px; background:rgba(7,20,42,.78); color:#f6f1e6; font-size:12px; letter-spacing:.06em; text-transform:uppercase; padding:5px 10px; border-radius:999px; }
+  @media (max-width:600px){
+    .ts{ min-height:480px; }
+    .tsi{ z-index:0; right:0; top:0; width:100%; height:46%; object-fit:cover; object-position:50% 0; border-radius:0; box-shadow:none; }
+    .tsl.pic::before{ content:''; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(10,26,51,0) 24%, rgba(10,26,51,.9) 41%, #0a1a33 46%); }
+    .tsl.pic .tsc{ padding-right:20px; }
+    .spot .big.flyerbig{ min-height:440px; }
+    .slide .tile.cpt{ bottom:auto; height:48%; } .cnote{ top:40px; }
+  }
   /* phone & tablet: swipeable section menu under the header */
   .quick{ display:none; }
   @media (max-width:1100px){
@@ -357,7 +396,7 @@
   <button class="menu" aria-label="Menu" onclick="document.getElementById('mast').classList.toggle('open')">☰</button>
 </div></header>
 <nav class="quick" aria-label="Sections"><div class="wrap">
-  <a href="#ulms" class="on">Seattle News</a><a href="#latest">Latest</a><a href="#good">Good News</a><a href="#events">Events</a><a href="#programs">Programs</a><a href="#tech">Tech</a><a href="#services">Book &amp; Hire</a><a href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Donate</a>
+  <a href="#stories" class="on">Top Stories</a><a href="#ulms">Seattle News</a><a href="#latest">Latest</a><a href="#good">Good News</a><a href="#events">Events</a><a href="#programs">Programs</a><a href="#tech">Tech</a><a href="#services">Book &amp; Hire</a><a href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Donate</a>
 </div></nav>
 
 <div class="ticker"><div class="wrap"><b>TRENDING</b><div class="rail"><div class="run" id="run">
@@ -366,29 +405,42 @@
   <span>First Friday: The Next Gen · Fri, Dec 4 · 7–10 PM · Edison Square · free, all ages</span>
   <span>Seattle: the Urban League of Metropolitan Seattle celebrated its 25th Annual Breakfast with Kamala Harris on Dec 1</span>
   <span>Good News: Melanin Money members pass $1.1 billion in net worth</span>
+  <span>TV: "The Drop: A Snowfall Saga" renewed for Season 2 on FX and Hulu</span>
   <span>Paint Drip &amp; Trap Hits · Dec 19 · The Poet, Tacoma · tickets on Give Lively</span>
   <span>Help raise $500,000 for Phase 1 of the U FAMILY Community Technology &amp; Resource Center</span>
   <span>New on UFamily News: good news and programs from Seattle to Atlanta</span>
   <span>Nominate a Black-led organization for our weekly Spotlight</span>
 </div></div></div></div>
 
+<section class="tstories" id="stories"><div class="wrap">
+  <div class="sh"><i></i><h2>Top Stories</h2><span class="bar"></span><span class="tsday" id="tsday">Today</span></div>
+  <div class="ts" id="ts" aria-roledescription="carousel">
+    <a class="tsl pic on" href="#ulms" style="--bg:linear-gradient(135deg,#4a1230 0%,#0a1a33 70%)"><img class="tsi" src="https://i0.wp.com/urbanleague.org/wp-content/uploads/2026/08/25AB-Save-the-Date.jpg?w=900&ssl=1" alt="Save-the-date flyer for the Urban League of Metropolitan Seattle's 25th Annual Breakfast, December 1, 2026"><div class="tsc"><span class="kick">Seattle · Tue, Dec 1</span><h3>Urban League of Metropolitan Seattle marks its 25th Annual Breakfast with Kamala Harris</h3><p>A sold-out "Empowerment in Action" morning at the Seattle Convention Center Summit.</p><span class="tsgo">Read the story →</span></div></a>
+    <a class="tsl" href="https://thegrio.com/2026/12/01/the-drop-a-snowfall-saga-renewed-season-2-fx-hulu/" target="_blank" rel="noopener" style="--bg:linear-gradient(135deg,#3b1450 0%,#0a1a33 70%)"><div class="tsg">S2</div><div class="tsc"><span class="kick">TV · Tue, Dec 1</span><h3>"The Drop: A Snowfall Saga" is renewed for Season 2</h3><p>FX and Hulu ordered eight more episodes of the Snowfall spinoff. Gail Bean and Isaiah John return as Wanda and Leon, following the rise of West Coast hip-hop in the '90s.</p><span class="tsgo">Read on TheGrio →</span></div></a>
+    <a class="tsl" href="https://www.blackenterprise.com/melanin-money-billion-community-wealth/" target="_blank" rel="noopener" style="--bg:linear-gradient(135deg,#0f4a33 0%,#0a1a33 70%)"><div class="tsg">$1.1B</div><div class="tsc"><span class="kick">Financial wellness · Nationwide</span><h3>Melanin Money members pass $1.1 billion in net worth</h3><p>The financial education community is building MMvestED in U to give HBCU students investing accounts.</p><span class="tsgo">Read on Black Enterprise →</span></div></a>
+    <a class="tsl" href="https://frontporch.seattle.gov/2026/06/23/community-led-projects-across-seattle-receive-nearly-1-million-through-neighborhood-matching-fund/" target="_blank" rel="noopener" style="--bg:linear-gradient(135deg,#1d3d6b 0%,#0a1a33 70%)"><div class="tsg">PNW</div><div class="tsc"><span class="kick">Seattle · Culture</span><h3>Seattle funds Black history and culture projects</h3><p>The Black and Tan Musical, a Black theater history exhibit and two Juneteenth celebrations.</p><span class="tsgo">Read more →</span></div></a>
+    <a class="tsl" href="#events" style="--bg:linear-gradient(135deg,#6b2a5a 0%,#0a1a33 70%)"><div class="tsg">Dec 19</div><div class="tsc"><span class="kick">UFamily.org · Tacoma · 21+</span><h3>Paint Drip &amp; Trap Hits at The Poet</h3><p>Our paint-and-sip fundraiser. $25 includes your canvas and 1 drink ticket.</p><span class="tsgo">Get the details →</span></div></a>
+    <div class="tsnav"><button class="tsp" aria-label="Previous story">‹</button><div class="tsdots" id="tsdots"></div><button class="tsn" aria-label="Next story">›</button></div>
+  </div>
+</div></section>
+
 <section class="feat" id="top"><div class="wrap">
   <div class="sh" style="color:var(--gold2)"><i style="background:var(--gold2)"></i><h2 style="color:var(--ink)">From UFamily.org</h2><span class="bar"></span><a href="#programs" style="color:var(--gold2)">All programs &amp; events →</a></div>
   <div class="grid">
     <div class="slides" id="slides">
       <div class="slide on"><img src="fwcc26-07-kerry-and-sharonda-barner-first-citizens.jpg" alt="Kerry Williams and Sharonda Barner of First Citizens Bank on stage at the 2nd Annual FWCC" style="object-position:60% 30%"><div class="cap"><div class="kick">Recap · 2nd Annual FWCC · October 18, 2026 · Tacoma</div><h2>Building generational wealth, together.</h2><p>Thank you, First Citizens Bank, for sponsoring the 2nd Annual Financial Wellness Community Convention, and a special shout-out to Sharonda Barner.</p><a class="btn gold" href="#fwcc26">See the recap</a></div></div>
-      <div class="slide"><div class="tile t-org"><div class="glyph">25 Years<small>URBAN LEAGUE · SEATTLE</small></div></div><div class="cap"><div class="kick">Community News · Seattle · Tuesday, December 1</div><h2>"Empowerment in Action" with Kamala Harris</h2><p>The Urban League of Metropolitan Seattle marked its 25th Annual Breakfast at the Seattle Convention Center Summit, a sold-out morning for the Pacific Northwest.</p><a class="btn gold" href="#ulms">Read the story</a></div></div>
+      <div class="slide"><img src="https://i0.wp.com/urbanleague.org/wp-content/uploads/2026/08/25AB-Save-the-Date.jpg?w=900&ssl=1" alt="Save-the-date flyer for the Urban League of Metropolitan Seattle's 25th Annual Breakfast, December 1, 2026" style="object-position:50% 0"><div class="cap"><div class="kick">Community News · Seattle · Tuesday, December 1</div><h2>"Empowerment in Action" with Kamala Harris</h2><p>The Urban League of Metropolitan Seattle marked its 25th Annual Breakfast at the Seattle Convention Center Summit, a sold-out morning for the Pacific Northwest.</p><a class="btn gold" href="#ulms">Read the story</a></div></div>
       <div class="slide"><video src="paint-drip-promo.mp4" poster="paint-drip-promo-poster.jpg" muted autoplay loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video><div class="cap"><div class="kick">Fundraiser · Saturday, December 19, 2026 · 7–11 PM · The Poet, Tacoma</div><h2>Paint Drip &amp; Trap Hits</h2><p>An official UFamily.org fundraiser: a paint-and-sip night with a trap and R&amp;B soundtrack. $25 includes your paint canvas and 1 drink ticket. 21+, valid photo ID required.</p><a class="btn gold" href="https://secure.givelively.org/event/universal-family-connections/paint-drip-and-trap-hits-paint-sip-vibe" target="_blank" rel="noopener">Get tickets</a></div></div>
-      <div class="slide"><img src="art-05-commencement-bay.jpg" alt="Commencement Bay, Tacoma"><div class="cap"><div class="kick">Capital campaign · Phase 1</div><h2>Help us raise $500,000 for land in Tacoma.</h2><p>The future U FAMILY Community Technology &amp; Resource Center: a place designed to uplift, connect and empower our community. Five-year vision, complete by 2030.</p><a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Invest in Phase 1</a></div></div>
+      <div class="slide"><div class="tile cpt" role="img" aria-label="Concept picture of the inside of the future U FAMILY Technology &amp; Resource Center"></div><span class="cnote">Concept picture</span><div class="cap"><div class="kick">Capital campaign · Phase 1</div><h2>Help us raise $500,000 for land in Tacoma.</h2><p>The future U FAMILY Community Technology &amp; Resource Center: a place designed to uplift, connect and empower our community. Five-year vision, complete by 2030.</p><a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Invest in Phase 1</a></div></div>
       <div class="slide"><img src="fwcc-2027-artwork-no-text.jpg" alt="Community convention hall" style="object-position:50% 30%"><div class="cap"><div class="kick">3rd Annual · Coming in 2027</div><h2>Financial Wellness Community Convention</h2><p>Workshops, resources and community for families building financial wellness and generational wealth. Details coming soon.</p><a class="btn gold" href="#news">Get the first announcement</a></div></div>
       <div class="dots" id="dots"></div>
     </div>
     <div class="side" id="side">
       <div class="kick lbl">Happening at UFamily.org</div>
       <div class="si on" data-i="0"><div class="th"><img src="fwcc26-07-kerry-and-sharonda-barner-first-citizens.jpg" alt="" style="object-position:62% 30%"></div><div><b>FWCC 2026 recap</b><small>Thank you, First Citizens Bank</small></div></div>
-      <div class="si" data-i="1"><div class="th tile t-org"></div><div><b>Urban League · 25th Breakfast</b><small>Seattle · Dec 1 · with Kamala Harris</small></div></div>
+      <div class="si" data-i="1"><div class="th flyer"></div><div><b>Urban League · 25th Breakfast</b><small>Seattle · Dec 1 · with Kamala Harris</small></div></div>
       <div class="si" data-i="2"><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div><div><b>Paint Drip &amp; Trap Hits</b><small>Sat, Dec 19 · Tacoma</small></div></div>
-      <div class="si" data-i="3"><div class="th"><img src="art-05-commencement-bay.jpg" alt=""></div><div><b>Phase 1: $500K for land</b><small>Capital campaign</small></div></div>
+      <div class="si" data-i="3"><div class="th cpt"></div><div><b>Phase 1: $500K for land</b><small>Capital campaign</small></div></div>
       <div class="si" data-i="4"><div class="th"><img src="fwcc-2027-artwork-no-text.jpg" alt=""></div><div><b>Financial Wellness Convention</b><small>3rd Annual · 2027</small></div></div>
     </div>
   </div>
@@ -397,14 +449,14 @@
 <section class="spot dark" id="ulms"><div class="wrap">
   <div class="sh"><i></i><h2>Community News · Seattle</h2><span class="bar"></span><a href="https://urbanleague.org/25th-annual-breakfast/" target="_blank" rel="noopener" style="color:var(--org)">Event page →</a></div>
   <div class="grid">
-    <div class="big tile t-org rv"><div class="glyph">25 Years<small>URBAN LEAGUE ANNUAL BREAKFAST · DEC 1, 2026</small></div></div>
+    <div class="big flyerbig rv" role="img" aria-label="Save-the-date flyer for the Urban League of Metropolitan Seattle's 25th Annual Breakfast, December 1, 2026"></div>
     <div class="txt rv">
       <span class="kick">Pacific Northwest · Tue, Dec 1, 2026</span>
       <h3 class="hd">"Empowerment in Action": the Urban League of Metropolitan Seattle marks its 25th Annual Breakfast with Kamala Harris</h3>
       <p>The Urban League of Metropolitan Seattle brought the Pacific Northwest together on Tuesday morning, December 1, at the Seattle Convention Center Summit for its 25th Annual Breakfast, themed "Empowerment in Action." Former Vice President Kamala Harris was the event's special guest, and the breakfast sold out.</p>
       <p>Led by President &amp; CEO Michelle Y. Merriweather, the Urban League's work reaches across education (Youth Maritime, Summer University, Youth Web Design), entrepreneurship (the Black Business Directory, an incubator and capital readiness), housing (eviction prevention, homeownership and financial empowerment), health (Black Health Matters, Healthy Black Minds) and workforce training in construction trades and tech. Twenty-five years of this breakfast is twenty-five years of our region investing in Black families, businesses and futures. We're proud to share it.</p>
       <div class="acts"><a class="btn gold" href="https://urbanleague.org/" target="_blank" rel="noopener">Explore the Urban League's programs</a></div>
-      <p style="font-size:13px">Source: <a href="https://urbanleague.org/25th-annual-breakfast/" target="_blank" rel="noopener" style="color:var(--gold2)">Urban League of Metropolitan Seattle</a>.</p>
+      <p style="font-size:13px">Source and flyer: <a href="https://urbanleague.org/25th-annual-breakfast/" target="_blank" rel="noopener" style="color:var(--gold2)">Urban League of Metropolitan Seattle</a>. The flyer is the Urban League's own save-the-date artwork.</p>
     </div>
   </div>
 </div></section>
@@ -504,9 +556,9 @@
     <a class="lead rv" href="#fwcc26"><img src="fwcc26-02-kenny-williams-goldhouse.jpg" alt="Speaker at the 2nd Annual FWCC" style="object-position:50% 35%"><div class="cap"><span class="kick" style="color:var(--gold2)">Recap · FWCC 2026</span><h3 class="hd">Thank you, Tacoma: the 2nd Annual Financial Wellness Community Convention</h3><p>Real conversations about building generational wealth, sponsored by First Citizens Bank. See the photos.</p></div></a>
     <div class="list">
       <a class="li rv" href="#events"><div class="n">1</div><div><span class="kick" style="color:#7b5cc4">Fri, Dec 4 · All ages</span><h4>First Friday: The Next Gen live music showcase at Edison Square</h4></div><div class="th"><img src="next-gen-first-friday-dec4-flyer.jpg" alt="" style="object-position:50% 0"></div></a>
-      <a class="li rv" href="#ulms"><div class="n">2</div><div><span class="kick" style="color:#22915a">Seattle · Dec 1</span><h4>The Urban League of Metropolitan Seattle's 25th Annual Breakfast with Kamala Harris</h4></div><div class="th tile t-org"></div></a>
+      <a class="li rv" href="#ulms"><div class="n">2</div><div><span class="kick" style="color:#22915a">Seattle · Dec 1</span><h4>The Urban League of Metropolitan Seattle's 25th Annual Breakfast with Kamala Harris</h4></div><div class="th flyer"></div></a>
       <a class="li rv" href="#events"><div class="n">3</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: tickets on Give Lively</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
-      <a class="li rv" href="#vision"><div class="n">4</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th"><img src="art-05-commencement-bay.jpg" alt=""></div></a>
+      <a class="li rv" href="#vision"><div class="n">4</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th cpt"></div></a>
     </div>
   </div>
 </div></section>
@@ -618,7 +670,7 @@
     clearInterval(timer); if (!shot) timer = setInterval(() => show(cur + 1), 6500);
   }
   sides.forEach(s => s.onclick = () => show(+s.dataset.i, true));
-  show(0);
+  show(shot ? (+new URLSearchParams(location.search).get('feat') || 0) : 0);
   // photo lightbox for the FWCC recap
 const lb = document.getElementById('lb');
 function openLb(html) { lb.innerHTML = html; lb.classList.add('on'); }
@@ -629,6 +681,19 @@ document.addEventListener('click', e => {
   const f = e.target.closest('#mosaic figure'); if (f) openLb(`<img src="${f.querySelector('img').src}" alt="">`);
 });
   addEventListener('keydown', e => { if (e.key === 'Escape') { lb.classList.remove('on'); lb.innerHTML = ''; } });
+  // Top Stories slideshow: auto-advance, arrows, dots, swipe
+  (() => {
+    const box = document.getElementById('ts'); if (!box) return;
+    const ss = [...box.querySelectorAll('.tsl')], dd = document.getElementById('tsdots'); let c = 0, t;
+    const day = document.getElementById('tsday'); if (day) day.textContent = new Date().toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric' });
+    ss.forEach((_, i) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Story ' + (i + 1)); b.onclick = () => go(i, true); dd.appendChild(b); });
+    function go(i, user){ c = (i + ss.length) % ss.length; ss.forEach((s, k) => s.classList.toggle('on', k === c)); [...dd.children].forEach((d, k) => d.classList.toggle('on', k === c)); if (user) { clearInterval(t); start(); } }
+    function start(){ if (!shot && !matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(() => go(c + 1), 6000); }
+    box.querySelector('.tsp').onclick = () => go(c - 1, true); box.querySelector('.tsn').onclick = () => go(c + 1, true);
+    let x0 = null; box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive:true });
+    box.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { e.preventDefault(); go(c + (dx < 0 ? 1 : -1), true); } x0 = null; });
+    go(shot ? (+new URLSearchParams(location.search).get('slide') || 0) : 0); start();
+  })();
   // close the phone menu after a link is tapped
   document.querySelectorAll('#mast nav a').forEach(a => a.addEventListener('click', () => document.getElementById('mast').classList.remove('open')));
   // reveal on scroll
