@@ -313,6 +313,31 @@
     .vision .nums{ gap:24px; } .ribbon{ font-size:10.5px; }
     .sh h2{ font-size:21px; } .sh .bar{ display:none; } .sh a{ font-size:12px; margin-left:auto; text-align:right; } .sh i{ height:22px; }
     .mast .btn.gold{ padding:9px 16px; }
+    /* phone reading (Dec 2) */
+    section{ padding:40px 0; }
+    body{ -webkit-text-size-adjust:100%; }
+    .spot .big{ min-height:170px; } .spot .grid{ gap:20px; }
+    .spot .txt{ gap:12px; } .spot .txt h3{ font-size:25px; line-height:1.25; }
+    .spot .txt p{ font-size:16.5px; line-height:1.65; }
+    .spot .acts .btn{ width:100%; text-align:center; }
+    .gn{ gap:16px; } .gcard{ padding:20px 18px; }
+    .gcard h3{ font-size:20px; } .gcard p{ font-size:15.5px; line-height:1.65; }
+    .gcard p a{ display:inline-block; margin-top:8px; padding:6px 0; }
+    .li h4{ font-size:16px; line-height:1.35; }
+    .tile .glyph{ font-size:46px; }
+    .side{ display:flex; flex-direction:row; overflow-x:auto; gap:10px; scrollbar-width:none; -webkit-overflow-scrolling:touch; padding-bottom:4px; height:auto; align-items:flex-start; grid-template-rows:none; }
+    .side::-webkit-scrollbar{ display:none; }
+    .side .lbl{ display:none; }
+    .side .si{ flex:0 0 72%; height:auto; min-height:0; }
+  }
+  /* phone & tablet: swipeable section menu under the header */
+  .quick{ display:none; }
+  @media (max-width:1100px){
+    .quick{ display:block; background:#0a1a33; border-bottom:1px solid rgba(232,207,138,.25); }
+    .quick .wrap{ display:flex; gap:8px; overflow-x:auto; padding:10px 0; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+    .quick .wrap::-webkit-scrollbar{ display:none; }
+    .quick a{ flex:0 0 auto; font-family:var(--cond); font-size:14px; letter-spacing:.05em; text-transform:uppercase; color:#f6f1e6; border:1px solid rgba(232,207,138,.45); border-radius:999px; padding:8px 14px; white-space:nowrap; }
+    .quick a.on{ background:var(--gold2); color:#0a1a33; border-color:var(--gold2); font-weight:700; }
   }
 </style>
 </head>
@@ -331,16 +356,19 @@
   <a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener" style="margin-left:8px">Donate</a>
   <button class="menu" aria-label="Menu" onclick="document.getElementById('mast').classList.toggle('open')">☰</button>
 </div></header>
+<nav class="quick" aria-label="Sections"><div class="wrap">
+  <a href="#ulms" class="on">Seattle News</a><a href="#latest">Latest</a><a href="#good">Good News</a><a href="#events">Events</a><a href="#programs">Programs</a><a href="#tech">Tech</a><a href="#services">Book &amp; Hire</a><a href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Donate</a>
+</div></nav>
 
 <div class="ticker"><div class="wrap"><b>TRENDING</b><div class="rail"><div class="run" id="run">
   <span>Book our Downtown Tacoma photo, video &amp; podcast studio from $55/hour · video editing &amp; design on Fiverr from $40</span>
   <span>Thank you, First Citizens Bank, for sponsoring the 2nd Annual FWCC · shout-out to Sharonda Barner</span>
-  <span>Friendsgiving Dinner · Tue, Nov 24 · 4–8 PM · Manuscript, 203 Tacoma Ave S · free, take-out available</span>
   <span>First Friday: The Next Gen · Fri, Dec 4 · 7–10 PM · Edison Square · free, all ages</span>
-  <span>GivingTuesday is Dec 1: power youth and family programs in Tacoma</span>
+  <span>Seattle: the Urban League of Metropolitan Seattle celebrated its 25th Annual Breakfast with Kamala Harris on Dec 1</span>
+  <span>Good News: Melanin Money members pass $1.1 billion in net worth</span>
   <span>Paint Drip &amp; Trap Hits · Dec 19 · The Poet, Tacoma · tickets on Give Lively</span>
   <span>Help raise $500,000 for Phase 1 of the U FAMILY Community Technology &amp; Resource Center</span>
-  <span>UFamily News is coming soon: good news, tech and leaders from across America</span>
+  <span>New on UFamily News: good news and programs from Seattle to Atlanta</span>
   <span>Nominate a Black-led organization for our weekly Spotlight</span>
 </div></div></div></div>
 
@@ -349,7 +377,7 @@
   <div class="grid">
     <div class="slides" id="slides">
       <div class="slide on"><img src="fwcc26-07-kerry-and-sharonda-barner-first-citizens.jpg" alt="Kerry Williams and Sharonda Barner of First Citizens Bank on stage at the 2nd Annual FWCC" style="object-position:60% 30%"><div class="cap"><div class="kick">Recap · 2nd Annual FWCC · October 18, 2026 · Tacoma</div><h2>Building generational wealth, together.</h2><p>Thank you, First Citizens Bank, for sponsoring the 2nd Annual Financial Wellness Community Convention, and a special shout-out to Sharonda Barner.</p><a class="btn gold" href="#fwcc26">See the recap</a></div></div>
-      <div class="slide"><div class="tile t-give"><div class="glyph">Dec 1<small>GIVINGTUESDAY</small></div></div><div class="cap"><div class="kick">GivingTuesday · Tuesday, December 1</div><h2>Give today. Power the next generation.</h2><p>Your gift helps power UFamily.org’s youth and family programs in Tacoma.</p><a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Give on GivingTuesday</a></div></div>
+      <div class="slide"><div class="tile t-org"><div class="glyph">25 Years<small>URBAN LEAGUE · SEATTLE</small></div></div><div class="cap"><div class="kick">Community News · Seattle · Tuesday, December 1</div><h2>"Empowerment in Action" with Kamala Harris</h2><p>The Urban League of Metropolitan Seattle marked its 25th Annual Breakfast at the Seattle Convention Center Summit, a sold-out morning for the Pacific Northwest.</p><a class="btn gold" href="#ulms">Read the story</a></div></div>
       <div class="slide"><video src="paint-drip-promo.mp4" poster="paint-drip-promo-poster.jpg" muted autoplay loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video><div class="cap"><div class="kick">Fundraiser · Saturday, December 19, 2026 · 7–11 PM · The Poet, Tacoma</div><h2>Paint Drip &amp; Trap Hits</h2><p>An official UFamily.org fundraiser: a paint-and-sip night with a trap and R&amp;B soundtrack. $25 includes your paint canvas and 1 drink ticket. 21+, valid photo ID required.</p><a class="btn gold" href="https://secure.givelively.org/event/universal-family-connections/paint-drip-and-trap-hits-paint-sip-vibe" target="_blank" rel="noopener">Get tickets</a></div></div>
       <div class="slide"><img src="art-05-commencement-bay.jpg" alt="Commencement Bay, Tacoma"><div class="cap"><div class="kick">Capital campaign · Phase 1</div><h2>Help us raise $500,000 for land in Tacoma.</h2><p>The future U FAMILY Community Technology &amp; Resource Center: a place designed to uplift, connect and empower our community. Five-year vision, complete by 2030.</p><a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Invest in Phase 1</a></div></div>
       <div class="slide"><img src="fwcc-2027-artwork-no-text.jpg" alt="Community convention hall" style="object-position:50% 30%"><div class="cap"><div class="kick">3rd Annual · Coming in 2027</div><h2>Financial Wellness Community Convention</h2><p>Workshops, resources and community for families building financial wellness and generational wealth. Details coming soon.</p><a class="btn gold" href="#news">Get the first announcement</a></div></div>
@@ -358,7 +386,7 @@
     <div class="side" id="side">
       <div class="kick lbl">Happening at UFamily.org</div>
       <div class="si on" data-i="0"><div class="th"><img src="fwcc26-07-kerry-and-sharonda-barner-first-citizens.jpg" alt="" style="object-position:62% 30%"></div><div><b>FWCC 2026 recap</b><small>Thank you, First Citizens Bank</small></div></div>
-      <div class="si" data-i="1"><div class="th tile t-give"></div><div><b>GivingTuesday</b><small>Tue, Dec 1 · online</small></div></div>
+      <div class="si" data-i="1"><div class="th tile t-org"></div><div><b>Urban League · 25th Breakfast</b><small>Seattle · Dec 1 · with Kamala Harris</small></div></div>
       <div class="si" data-i="2"><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div><div><b>Paint Drip &amp; Trap Hits</b><small>Sat, Dec 19 · Tacoma</small></div></div>
       <div class="si" data-i="3"><div class="th"><img src="art-05-commencement-bay.jpg" alt=""></div><div><b>Phase 1: $500K for land</b><small>Capital campaign</small></div></div>
       <div class="si" data-i="4"><div class="th"><img src="fwcc-2027-artwork-no-text.jpg" alt=""></div><div><b>Financial Wellness Convention</b><small>3rd Annual · 2027</small></div></div>
@@ -366,22 +394,24 @@
   </div>
 </div></section>
 
+<section class="spot dark" id="ulms"><div class="wrap">
+  <div class="sh"><i></i><h2>Community News · Seattle</h2><span class="bar"></span><a href="https://urbanleague.org/25th-annual-breakfast/" target="_blank" rel="noopener" style="color:var(--org)">Event page →</a></div>
+  <div class="grid">
+    <div class="big tile t-org rv"><div class="glyph">25 Years<small>URBAN LEAGUE ANNUAL BREAKFAST · DEC 1, 2026</small></div></div>
+    <div class="txt rv">
+      <span class="kick">Pacific Northwest · Tue, Dec 1, 2026</span>
+      <h3 class="hd">"Empowerment in Action": the Urban League of Metropolitan Seattle marks its 25th Annual Breakfast with Kamala Harris</h3>
+      <p>The Urban League of Metropolitan Seattle brought the Pacific Northwest together on Tuesday morning, December 1, at the Seattle Convention Center Summit for its 25th Annual Breakfast, themed "Empowerment in Action." Former Vice President Kamala Harris was the event's special guest, and the breakfast sold out.</p>
+      <p>Led by President &amp; CEO Michelle Y. Merriweather, the Urban League's work reaches across education (Youth Maritime, Summer University, Youth Web Design), entrepreneurship (the Black Business Directory, an incubator and capital readiness), housing (eviction prevention, homeownership and financial empowerment), health (Black Health Matters, Healthy Black Minds) and workforce training in construction trades and tech. Twenty-five years of this breakfast is twenty-five years of our region investing in Black families, businesses and futures. We're proud to share it.</p>
+      <div class="acts"><a class="btn gold" href="https://urbanleague.org/" target="_blank" rel="noopener">Explore the Urban League's programs</a></div>
+      <p style="font-size:13px">Source: <a href="https://urbanleague.org/25th-annual-breakfast/" target="_blank" rel="noopener" style="color:var(--gold2)">Urban League of Metropolitan Seattle</a>.</p>
+    </div>
+  </div>
+</div></section>
+
 <section class="ue" id="events"><div class="wrap">
   <div class="sh"><i></i><h2>Upcoming Community Events</h2><span class="bar"></span><a href="#top">All events →</a></div>
-  <div class="ue-grid">
-    <article class="ev2 rv">
-      <div class="fl" data-img="friendsgiving-nov24-flyer.jpg"><img src="friendsgiving-nov24-flyer.jpg" alt="Friendsgiving Dinner flyer: Nov 24, 4 to 8 PM at Manuscript, 203 Tacoma Ave S"><div class="date">NOV<b>24</b></div></div>
-      <div class="body">
-        <span class="kick">Feeding families · Thanksgiving week</span>
-        <h3>Friendsgiving Dinner: a free Thanksgiving meal for Tacoma families</h3>
-        <ul><li>Tuesday, November 24, 2026 · 4–8 PM</li><li>Manuscript · 203 Tacoma Ave S, Tacoma</li><li>Free · no reservations · take-out available</li></ul>
-        <details><summary>Read more</summary>
-          <p>This Thanksgiving week, UFamily.org and our community partners are opening the doors at Manuscript for a free Friendsgiving Dinner. It's first come, first served: no charges, no reservations, no questions asked, and take-out is available for families who need it.</p>
-          <p>Made possible by generous volunteers and donations from Get To Know EM (GTKE), The Tacoma Vegans, Manuscript, Trini Plate, Feed Forward Kids Camp, Tag Team Media, Krownless Kids, Kings Burgers and Epilogue Kitchen Collective (The Footnote Project). Bring your family, bring a friend, and share the word.</p>
-        </details>
-        <div class="acts"><a class="btn line2" href="https://maps.apple.com/?q=203+Tacoma+Ave+S,+Tacoma,+WA" target="_blank" rel="noopener">Directions</a></div>
-      </div>
-    </article>
+  <div class="ue-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,400px));justify-content:center">
     <article class="ev2 rv">
       <div class="fl" data-img="next-gen-first-friday-dec4-flyer.jpg"><img src="next-gen-first-friday-dec4-flyer.jpg" alt="First Friday The Next Gen flyer: Friday Dec 4, 7 to 10 PM at Edison Square, 5415 South Tacoma Way" style="object-position:50% 0%"><div class="date">DEC<b>4</b></div></div>
       <div class="body">
@@ -424,7 +454,7 @@
         <li>Couch and lounge chair for interviews and podcasts</li>
         <li>Add-ons: Blackmagic 4K cameras, AI-tracking camera, strobe, lavalier mics, a video engineer and live streaming</li>
         <li>Headshots, brand shoots, video podcasts, YouTube, music videos and live streams</li>
-        <li>Meeting room also available, $40/hour</li>
+        <li>Meeting room also available, $40/hour (1-hour minimum)</li>
       </ul>
       <div class="acts"><a class="btn gold" href="mailto:kerry@ufamily.org?subject=Studio%20booking%20request&body=Date%3A%0AStart%20and%20end%20time%3A%0AWhat%20you%20are%20shooting%3A%0AHow%20many%20people%3A%0AAdd-ons%20(cameras%2C%20engineer%2C%20live%20stream)%3A">Request a booking</a><a class="btn ghost" href="mailto:kerry@ufamily.org?subject=Studio%20question">Ask a question</a></div>
     </div>
@@ -473,11 +503,10 @@
   <div class="grid">
     <a class="lead rv" href="#fwcc26"><img src="fwcc26-02-kenny-williams-goldhouse.jpg" alt="Speaker at the 2nd Annual FWCC" style="object-position:50% 35%"><div class="cap"><span class="kick" style="color:var(--gold2)">Recap · FWCC 2026</span><h3 class="hd">Thank you, Tacoma: the 2nd Annual Financial Wellness Community Convention</h3><p>Real conversations about building generational wealth, sponsored by First Citizens Bank. See the photos.</p></div></a>
     <div class="list">
-      <a class="li rv" href="#events"><div class="n">1</div><div><span class="kick" style="color:#22915a">Tue, Nov 24 · Free</span><h4>Friendsgiving Dinner: a free Thanksgiving meal at Manuscript, take-out available</h4></div><div class="th"><img src="friendsgiving-nov24-flyer.jpg" alt=""></div></a>
-      <a class="li rv" href="#events"><div class="n">2</div><div><span class="kick" style="color:#7b5cc4">Fri, Dec 4 · All ages</span><h4>First Friday: The Next Gen live music showcase at Edison Square</h4></div><div class="th"><img src="next-gen-first-friday-dec4-flyer.jpg" alt="" style="object-position:50% 0"></div></a>
-      <a class="li rv" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener"><div class="n">3</div><div><span class="kick" style="color:#22915a">GivingTuesday · Dec 1</span><h4>Give today and help power our programs in Tacoma</h4></div><div class="th tile t-give"></div></a>
-      <a class="li rv" href="#events"><div class="n">4</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: tickets on Give Lively</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
-      <a class="li rv" href="#vision"><div class="n">5</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th"><img src="art-05-commencement-bay.jpg" alt=""></div></a>
+      <a class="li rv" href="#events"><div class="n">1</div><div><span class="kick" style="color:#7b5cc4">Fri, Dec 4 · All ages</span><h4>First Friday: The Next Gen live music showcase at Edison Square</h4></div><div class="th"><img src="next-gen-first-friday-dec4-flyer.jpg" alt="" style="object-position:50% 0"></div></a>
+      <a class="li rv" href="#ulms"><div class="n">2</div><div><span class="kick" style="color:#22915a">Seattle · Dec 1</span><h4>The Urban League of Metropolitan Seattle's 25th Annual Breakfast with Kamala Harris</h4></div><div class="th tile t-org"></div></a>
+      <a class="li rv" href="#events"><div class="n">3</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: tickets on Give Lively</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
+      <a class="li rv" href="#vision"><div class="n">4</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th"><img src="art-05-commencement-bay.jpg" alt=""></div></a>
     </div>
   </div>
 </div></section>
@@ -508,8 +537,11 @@
 <section class="good" id="good"><div class="wrap">
   <div class="sh"><i></i><h2 style="color:var(--navy)">Good News</h2><span class="bar"></span></div>
   <div class="gn">
-    <div class="gcard rv"><span class="kick">Community <span class="soon">COMING SOON</span></span><h3>Community wins</h3><p>Stories of community work changing lives across the country, told by the people doing it.</p></div>
-    <div class="gcard rv"><span class="kick">Milestones <span class="soon">COMING SOON</span></span><h3>Milestones worth celebrating</h3><p>First homes, new businesses, graduations, and the lessons others can use.</p></div>
+    <div class="gcard rv"><span class="kick">Seattle · Pacific Northwest</span><h3>Seattle funds Black history and culture projects</h3><p>In June 2026 the Neighborhood Matching Fund backed community projects including the Black and Tan Musical on the Jackson Street Corridor and the civil rights era ($50,000), a free Black Arts West Alumni Association exhibition on Black theater history in the Northwest ($32,000), and two Juneteenth celebrations. <a href="https://frontporch.seattle.gov/2026/06/23/community-led-projects-across-seattle-receive-nearly-1-million-through-neighborhood-matching-fund/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: City of Seattle →</a></p></div>
+    <div class="gcard rv"><span class="kick">Washington State</span><h3>A Black-led fund investing in Black-led organizations</h3><p>The Black Future Co-op Fund, Washington's Black-led philanthropy co-founded by State Senator Twina Nobles and Angela Jones, has committed more than $8 million since 2020, including $2 million to 20 Black-led arts and education groups in its third round of "We See You" grants. <a href="https://seattlemedium.com/black-future-co-op-fund-invests-2m-in-black-led-arts-and-education-organizations" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: The Seattle Medium →</a></p></div>
+    <div class="gcard rv"><span class="kick">Nationwide · Financial wellness</span><h3>A community passing $1.1 billion in net worth</h3><p>Melanin Money, the financial education platform founded by Carter Cofield and George Acheampong, announced at Wealth Weekend 2026 in Atlanta that its members passed $1.1 billion in collective audited net worth. It's also building MMvestED in U to give HBCU students financial education and funded investment accounts. <a href="https://www.blackenterprise.com/melanin-money-billion-community-wealth/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: Black Enterprise →</a></p></div>
+    <div class="gcard rv"><span class="kick">Nationwide · Tech &amp; AI</span><h3>100 Black Men brings AI and financial literacy to its chapters</h3><p>100 Black Men of America, with more than 10,000 members reaching over 125,000 young people a year, became a founding partner of Operation HOPE's HOPE AI initiative, mobilizing mentors to teach inclusive financial and AI literacy. <a href="https://100blackmen.org/100-black-men-of-america-inc-joins-national-hope-ai-initiative-to-advance-inclusive-financial-and-ai-literacy-across-underserved-communities/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: 100 Black Men of America →</a></p></div>
+    <div class="gcard rv"><span class="kick">Seattle · Programs</span><h3>Youth, business and housing programs at the Urban League</h3><p>From the Youth Maritime Program and Summer University to the Black Business Directory, homeownership support and construction trades training, the Urban League of Metropolitan Seattle has programs for every stage of life. <a href="#ulms" style="color:#22915a;font-weight:700">Read our story →</a></p></div>
     <div class="gcard rv"><span class="kick">Share yours</span><h3>Have good news?</h3><p>Tell us about a win in your community. <a href="mailto:kerry@ufamily.org?subject=Good%20news%20for%20UFamily.org" style="color:#22915a;font-weight:700">Send it to us →</a></p></div></div>
 </div></section>
 
@@ -597,8 +629,13 @@ document.addEventListener('click', e => {
   const f = e.target.closest('#mosaic figure'); if (f) openLb(`<img src="${f.querySelector('img').src}" alt="">`);
 });
   addEventListener('keydown', e => { if (e.key === 'Escape') { lb.classList.remove('on'); lb.innerHTML = ''; } });
+  // close the phone menu after a link is tapped
+  document.querySelectorAll('#mast nav a').forEach(a => a.addEventListener('click', () => document.getElementById('mast').classList.remove('open')));
   // reveal on scroll
-  if (shot) { document.querySelectorAll('.rv').forEach(e => { e.style.transition = 'none'; e.classList.add('in'); }); document.querySelector('.mast').style.position = 'relative'; }
+  if (shot) { document.querySelectorAll('.rv').forEach(e => { e.style.transition = 'none'; e.classList.add('in'); }); document.querySelector('.mast').style.position = 'relative';
+    // preview only: ?shot=1&at=<section id> shows the page starting at that section
+    const at = new URLSearchParams(location.search).get('at'); let n = at && document.getElementById(at);
+    if (n) { while (n.parentElement && n.parentElement !== document.body) n = n.parentElement; let p = n.previousElementSibling; while (p) { if (p.tagName !== 'SCRIPT' && p.tagName !== 'STYLE') p.style.display = 'none'; p = p.previousElementSibling; } } }
   else { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 }); document.querySelectorAll('.rv').forEach(el => io.observe(el)); }
   document.querySelectorAll('.mast nav a').forEach(a => a.onclick = () => document.getElementById('mast').classList.remove('open'));
 </script>
