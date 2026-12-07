@@ -1,0 +1,122 @@
+// UFamily.org · Community Wins: today's edition.
+// Daily routine (same as The Cookout Report): update this file, then save a copy as
+// wins-editions/<edition date>.js and add the day to the top of wins-editions/list.js.
+// Never delete a dated file. Every story is our own writing and names its source.
+// To retire a story, add "removed": true (it stays in the dated archive).
+// Slideshow pictures (Dec 5): "img" = a picture the organization or a government source published
+// itself (never a news outlet's photo or stock photo without permission, never a child's face),
+// with "imgAlt" and "credit". "logo": true shows it on a white card. No picture yet: "big" = the
+// large number or word shown instead, the same way Top Stories does.
+window.UF_WINS = {
+  edition: "2026-12-05",
+  updated: "Saturday, December 5, 2026 · Updated 8:00 PM PT",
+  intro: "Positive nonprofit and community work in indigenous Black American communities, updated every day. Every story names its source.",
+  stories: [
+    {
+      id: "new-birth-village",
+      big: "390+",
+      added: "2026-12-05",
+      kick: "Atlanta area · Housing & food",
+      title: "A church puts 35 acres of its own land to work for homeownership",
+      text: "New Birth Missionary Baptist Church announced New Birth Village, a housing initiative of more than 390 homes on about 35 acres of debt-free land from its campus, with Operation HOPE as a partner. The church's King's Table Food Program has served more than 1.4 million people, and its scholarships have given nearly $4 million to more than 500 students over five years.",
+      source: "Black Enterprise",
+      date: "May 12, 2026",
+      url: "https://www.blackenterprise.com/new-birth-jamal-byrant-home-development-program/"
+    },
+    {
+      id: "mamatoto-village",
+      big: "D.C.",
+      added: "2026-12-05",
+      kick: "Washington, D.C. · Health",
+      title: "Mamatoto Village takes on the Black maternal health crisis from both ends",
+      text: "Mamatoto Village gives Black families culturally congruent support through pregnancy, birth and postpartum, and trains women of color to become perinatal health workers. TheGrio named it this GivingTuesday among the organizations filling gaps in their communities.",
+      source: "TheGrio",
+      date: "Dec 1, 2026",
+      url: "https://thegrio.com/2026/12/01/philanthropy-is-more-than-writing-a-check-heres-how-to-show-up-for-your-community-this-giving-tuesday/",
+      org: "https://www.mamatotovillage.org/"
+    },
+    {
+      id: "penumbra-black-nativity",
+      big: "34th",
+      added: "2026-12-05",
+      kick: "St. Paul · Culture",
+      title: "Black Nativity returns to Penumbra Theatre for its 34th year",
+      text: "Penumbra Theatre's Black Nativity runs Dec. 3 through 24 at 270 N. Kent St. in St. Paul, a holiday tradition now in its 34th year.",
+      source: "Minnesota Spokesman-Recorder",
+      date: "Dec 3, 2026",
+      url: "https://spokesman-recorder.com/2026/12/03/black-holiday-events-twin-cities-december-2026/"
+    },
+    {
+      id: "minneapolis-kwanzaa",
+      big: "Dec 26",
+      added: "2026-12-05",
+      kick: "Minneapolis · Kwanzaa",
+      title: "A free Pan-African Kwanzaa celebration, Dec. 26 to 31",
+      text: "Midtown Global Market (920 E. Lake St.) hosts a free Pan-African Kwanzaa Celebration from noon to 3 p.m. daily, Dec. 26 to 31, with drums, storytelling, youth activities, performances, food and the honoring of elders. The Cultural Wellness Center has organized the celebration in past years.",
+      source: "Minnesota Spokesman-Recorder",
+      date: "Dec 3, 2026",
+      url: "https://spokesman-recorder.com/2026/12/03/black-holiday-events-twin-cities-december-2026/"
+    },
+    {
+      id: "manatee-habitat-abh",
+      big: "3×",
+      added: "2026-12-05",
+      kick: "Florida · Homeownership",
+      title: "Habitat's Advancing Black Homeownership program triples its applicants",
+      text: "Manatee Habitat for Humanity's Advancing Black Homeownership Program, started in 2024, saw applicants grow from 50 in 2024 to 150 in 2025. Its first homeowner closed on her home on Jan. 9, 2026, and the goal is 15 families in homes by 2031.",
+      source: "Spectrum Bay News 9",
+      date: "Jan 19, 2026",
+      url: "https://baynews9.com/fl/tampa/news/2026/01/19/first-family-moves-in-under-habitat-s-black-homeownership-program",
+      org: "https://manateehabitat.org/abh/"
+    },
+    {
+      id: "black-future-coop",
+      big: "$8M+",
+      added: "2026-12-02",
+      kick: "Washington State",
+      title: "A Black-led fund investing in Black-led organizations",
+      text: "The Black Future Co-op Fund, Washington's Black-led philanthropy co-founded by State Senator Twina Nobles and Angela Jones, has committed more than $8 million since 2020, including $2 million to 20 Black-led arts and education groups in its third round of \"We See You\" grants.",
+      source: "The Seattle Medium",
+      url: "https://seattlemedium.com/black-future-co-op-fund-invests-2m-in-black-led-arts-and-education-organizations"
+    },
+    {
+      id: "seattle-nmf",
+      img: "https://frontporch.seattle.gov/wp-content/uploads/sites/8/2024/01/Movies-By-the-Tower_Turning-Red_1-NMF-2023.jpg",
+      imgAlt: "People on picnic blankets in a Seattle park at sunset watching an outdoor movie, a Neighborhood Matching Fund project",
+      credit: "Photo: City of Seattle",
+      added: "2026-12-02",
+      kick: "Seattle · Pacific Northwest",
+      title: "Seattle funds Black history and culture projects",
+      text: "In June 2026 the Neighborhood Matching Fund backed community projects including the Black and Tan Musical on the Jackson Street Corridor and the civil rights era ($50,000), a free Black Arts West Alumni Association exhibition on Black theater history in the Northwest ($32,000), and two Juneteenth celebrations.",
+      source: "City of Seattle",
+      date: "June 23, 2026",
+      url: "https://frontporch.seattle.gov/2026/06/23/community-led-projects-across-seattle-receive-nearly-1-million-through-neighborhood-matching-fund/"
+    },
+    {
+      id: "100-black-men-hope-ai",
+      img: "https://100blackmen.org/wp-content/uploads/2021/11/100-BM-New-Logo-k-871-%C2%AE.png",
+      imgAlt: "100 Black Men of America logo",
+      logo: true,
+      credit: "Logo: 100 Black Men of America",
+      added: "2026-12-02",
+      kick: "Nationwide · Tech & AI",
+      title: "100 Black Men brings AI and financial literacy to its chapters",
+      text: "100 Black Men of America, with more than 10,000 members reaching over 125,000 young people a year, became a founding partner of Operation HOPE's HOPE AI initiative, mobilizing mentors to teach inclusive financial and AI literacy.",
+      source: "100 Black Men of America",
+      url: "https://100blackmen.org/100-black-men-of-america-inc-joins-national-hope-ai-initiative-to-advance-inclusive-financial-and-ai-literacy-across-underserved-communities/"
+    },
+    {
+      id: "ulms-programs",
+      img: "https://i0.wp.com/urbanleague.org/wp-content/uploads/2026/08/25AB-Save-the-Date.jpg?w=900&ssl=1",
+      imgAlt: "Save-the-date flyer for the Urban League of Metropolitan Seattle's 25th Annual Breakfast",
+      credit: "Flyer: Urban League of Metropolitan Seattle",
+      added: "2026-12-02",
+      kick: "Seattle · Programs",
+      title: "Youth, business and housing programs at the Urban League",
+      text: "From the Youth Maritime Program and Summer University to the Black Business Directory, homeownership support and construction trades training, the Urban League of Metropolitan Seattle has programs for every stage of life.",
+      source: "UFamily.org",
+      url: "#ulms",
+      local: true
+    }
+  ]
+};
