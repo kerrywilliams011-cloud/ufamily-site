@@ -201,6 +201,19 @@
   .gcard .kick{ color:#22915a; }
   .gcard h3{ font-size:21px; line-height:1.3; margin:10px 0 10px; font-family:var(--serif); }
   .gcard p{ margin:0; color:#556078; font-size:14.5px; line-height:1.6; }
+  /* Community Wins: daily edition + archive (Dec 5) */
+  .wday{ margin-left:auto; font-family:var(--cond); font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:#22915a; white-space:nowrap; }
+  .wintro{ margin:-12px 0 18px; color:#556078; font-size:15px; max-width:760px; }
+  .warch{ margin:0 0 16px; padding:10px 16px; border-radius:8px; background:var(--red); color:#fff; font-weight:700; font-size:14px; }
+  .warch a{ color:#fff; text-decoration:underline; margin-left:6px; }
+  .wpager{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 20px; }
+  .wpager:empty{ display:none; }
+  .wpager a{ display:inline-block; padding:6px 12px; border-radius:999px; border:1px solid #22915a; color:#22915a; font-size:13px; font-weight:700; }
+  .wpager a.on{ background:#22915a; color:#fff; }
+  .gcard .new{ display:inline-block; margin-left:8px; font-family:var(--cond); font-size:10.5px; letter-spacing:.12em; padding:2px 7px; border-radius:3px; background:rgba(34,145,90,.12); color:#22915a; border:1px solid rgba(34,145,90,.4); }
+  .gcard .src{ display:block; margin-top:10px; color:#22915a; font-weight:700; font-size:14px; }
+  .gcard .src small{ color:#8a93a6; font-weight:400; }
+  @media (max-width:600px){ .good .sh{ flex-wrap:wrap; row-gap:6px; } .good .sh h2{ white-space:nowrap; } .wday{ flex-basis:100%; margin-left:0; white-space:normal; font-size:12px; } .wintro{ margin-top:0; } }
 
   /* watch */
   .watch{ background:#07142a; color:var(--ink); }
@@ -284,6 +297,23 @@
 .svc .fvhead b{ font-family:var(--cond); font-size:22px; letter-spacing:.06em; text-transform:uppercase; }
 .svc .fvhead a{ color:#4ee39a; font-weight:700; font-size:14px; }
 .svc .fine{ margin-top:22px; font-size:12.5px; color:var(--muted); opacity:.85; }
+/* Coloring book ad (Kerry, 2026-12-03) */
+.svc .cbad{ display:grid; grid-template-columns:auto 1fr; gap:34px; align-items:center; margin:34px 0 0; padding:30px 34px; border-radius:16px; background:linear-gradient(120deg,#f7f4ee 0%,#f3e6c4 100%); color:var(--text); border:1px solid rgba(201,162,74,.55); box-shadow:0 18px 40px rgba(0,0,0,.28); position:relative; overflow:hidden; }
+.svc .cbad .covers{ display:flex; align-items:flex-end; padding:6px 10px 6px 4px; }
+.svc .cbad .covers a{ display:block; line-height:0; }
+.svc .cbad .covers img{ width:150px; height:196px; object-fit:cover; border-radius:6px; box-shadow:0 12px 26px rgba(10,26,51,.35); display:block; }
+.svc .cbad .covers a + a img{ width:122px; height:159px; margin-left:-26px; transform:rotate(5deg); }
+.svc .cbad .covers a:first-child img{ transform:rotate(-3deg); position:relative; z-index:1; }
+.svc .cbad .lab{ font-family:var(--cond); font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#9a7a2c; font-weight:600; }
+.svc .cbad h3{ font-family:var(--serif); font-size:clamp(24px,2.6vw,32px); line-height:1.15; margin:8px 0 10px; color:var(--navy); }
+.svc .cbad p{ margin:0 0 8px; font-size:15.5px; line-height:1.6; color:#2a3346; max-width:620px; }
+.svc .cbad .meta{ font-family:var(--cond); font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--navy2); margin:4px 0 16px; }
+.svc .cbad .meta b{ color:#9a7a2c; font-size:18px; letter-spacing:.02em; }
+.svc .cbad .acts{ display:flex; flex-wrap:wrap; gap:10px; }
+.svc .cbad .b1{ display:inline-block; padding:12px 20px; border-radius:999px; background:var(--navy); color:#fff; font-weight:700; font-size:15px; text-decoration:none; }
+.svc .cbad .b2{ display:inline-block; padding:11px 18px; border-radius:999px; border:1.5px solid var(--navy); color:var(--navy); font-weight:700; font-size:15px; text-decoration:none; }
+.svc .cbad .b1:hover{ background:var(--navy2); } .svc .cbad .b2:hover{ background:rgba(10,26,51,.06); }
+@media (max-width:700px){ .svc .cbad{ grid-template-columns:1fr; gap:18px; padding:24px 20px; } .svc .cbad .covers{ justify-content:center; } .svc .cbad .covers img{ width:120px; height:157px; } .svc .cbad .covers a + a img{ width:100px; height:131px; } }
 @media (max-width:900px){ .svc .studio{ grid-template-columns:1fr; } .svc .studio .ph{ min-height:240px; } .svc .gigs{ grid-template-columns:1fr; } }
   .rv{ opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease; }
   .rv.in{ opacity:1; transform:none; }
@@ -369,6 +399,31 @@
     .spot .big.flyerbig{ min-height:440px; }
     .slide .tile.cpt{ bottom:auto; height:48%; } .cnote{ top:40px; }
   }
+  /* Community Wins slideshow: same look as Top Stories (Dec 5) */
+  .wins{ border-top:1px solid rgba(232,207,138,.18); }
+  .wins .sh i{ background:var(--good); }
+  .wins .wintro{ margin:-14px 0 16px; color:rgba(246,241,230,.78); }
+  .wins .wpager a{ border-color:rgba(232,207,138,.6); color:var(--gold2); }
+  .wins .wpager a.on{ background:var(--gold2); color:#0a1a33; }
+  .wins .warch{ background:rgba(224,73,63,.9); }
+  .wins .ts{ min-height:400px; }
+  .wins .tsc p{ display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+  .wins .tsi{ width:40%; object-fit:cover; }
+  .wins .tsl.pic .tsc{ padding-right:calc(40% + 64px); }
+  .wins .tsi.logo{ background:#fff; padding:28px; object-fit:contain; }
+  .wins .new{ display:inline-block; margin-left:8px; vertical-align:2px; font-family:var(--cond); font-size:10.5px; letter-spacing:.12em; padding:2px 7px; border-radius:3px; background:rgba(63,191,127,.18); color:#7fe0ac; border:1px solid rgba(63,191,127,.5); }
+  .wins .tsc .src{ display:block; margin:-4px 0 12px; font-size:12.5px; color:rgba(246,241,230,.6); }
+  .wins .tsc .src a{ color:inherit; text-decoration:underline; }
+  @media (max-width:600px){
+    .wins .wintro{ margin-top:-12px; font-size:14.5px; }
+    .wins .ts{ min-height:600px; }
+    .wins .tsc p{ -webkit-line-clamp:6; }
+    .wins .tsl.pic::before{ display:none; }
+    .wins .tsl.pic .tsi{ position:static; display:block; width:100%; height:200px; object-fit:cover; }
+    .wins .tsl.pic .tsc{ position:static; padding:16px 20px 64px; }
+    .wins .tsl.pic .tsc p{ -webkit-line-clamp:5; }
+    .wins .tsi.logo{ padding:30px 22%; object-fit:contain; }
+  }
   /* phone & tablet: swipeable section menu under the header */
   .quick{ display:none; }
   @media (max-width:1100px){
@@ -390,25 +445,24 @@
 <header class="mast" id="mast"><div class="wrap row1">
   <a class="logo" href="#top">UFAMILY<span>.org</span><small>THE FUTURE OF AMERICA</small></a>
   <nav>
-    <a href="#latest">News</a><a href="#good">Good News</a><a href="#tech">Tech &amp; Future</a><a href="#spot">Organizations</a><a href="#connect">Leaders</a><a href="#watch">Watch</a><a href="#programs">Programs</a><a href="#events">Events</a><a href="#services" style="color:var(--gold2)">Book &amp; Hire</a>
+    <a href="#latest">News</a><a href="#good">Community Wins</a><a href="#tech">Tech &amp; Future</a><a href="#spot">Organizations</a><a href="#connect">Leaders</a><a href="#watch">Watch</a><a href="#programs">Programs</a><a href="#events">Events</a><a href="#services" style="color:var(--gold2)">Book &amp; Hire</a>
   </nav>
   <a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener" style="margin-left:8px">Donate</a>
   <button class="menu" aria-label="Menu" onclick="document.getElementById('mast').classList.toggle('open')">☰</button>
 </div></header>
 <nav class="quick" aria-label="Sections"><div class="wrap">
-  <a href="#stories" class="on">Top Stories</a><a href="#ulms">Seattle News</a><a href="#latest">Latest</a><a href="#good">Good News</a><a href="#events">Events</a><a href="#programs">Programs</a><a href="#tech">Tech</a><a href="#services">Book &amp; Hire</a><a href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Donate</a>
+  <a href="#stories" class="on">Top Stories</a><a href="#good">Community Wins</a><a href="#ulms">Seattle News</a><a href="#latest">Latest</a><a href="#events">Events</a><a href="#programs">Programs</a><a href="#tech">Tech</a><a href="#services">Book &amp; Hire</a><a href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Donate</a>
 </div></nav>
 
 <div class="ticker"><div class="wrap"><b>TRENDING</b><div class="rail"><div class="run" id="run">
   <span>Book our Downtown Tacoma photo, video &amp; podcast studio from $55/hour · video editing &amp; design on Fiverr from $40</span>
   <span>Thank you, First Citizens Bank, for sponsoring the 2nd Annual FWCC · shout-out to Sharonda Barner</span>
-  <span>First Friday: The Next Gen · Fri, Dec 4 · 7–10 PM · Edison Square · free, all ages</span>
   <span>Seattle: the Urban League of Metropolitan Seattle celebrated its 25th Annual Breakfast with Kamala Harris on Dec 1</span>
   <span>Good News: Melanin Money members pass $1.1 billion in net worth</span>
   <span>TV: "The Drop: A Snowfall Saga" renewed for Season 2 on FX and Hulu</span>
   <span>Paint Drip &amp; Trap Hits · Dec 19 · The Poet, Tacoma · tickets on Give Lively</span>
   <span>Help raise $500,000 for Phase 1 of the U FAMILY Community Technology &amp; Resource Center</span>
-  <span>New on UFamily News: good news and programs from Seattle to Atlanta</span>
+  <span>New every day: Community Wins, positive nonprofit and community work, every story sourced</span>
   <span>Nominate a Black-led organization for our weekly Spotlight</span>
 </div></div></div></div>
 
@@ -422,6 +476,21 @@
     <a class="tsl" href="#events" style="--bg:linear-gradient(135deg,#6b2a5a 0%,#0a1a33 70%)"><div class="tsg">Dec 19</div><div class="tsc"><span class="kick">UFamily.org · Tacoma · 21+</span><h3>Paint Drip &amp; Trap Hits at The Poet</h3><p>Our paint-and-sip fundraiser. $25 includes your canvas and 1 drink ticket.</p><span class="tsgo">Get the details →</span></div></a>
     <div class="tsnav"><button class="tsp" aria-label="Previous story">‹</button><div class="tsdots" id="tsdots"></div><button class="tsn" aria-label="Next story">›</button></div>
   </div>
+</div></section>
+
+<section class="tstories wins" id="good"><div class="wrap">
+  <div class="sh"><i></i><h2>Community Wins</h2><span class="bar"></span><span class="tsday" id="wday">Updated daily</span></div>
+  <p class="wintro" id="wintro">Positive nonprofit and community work in indigenous Black American communities, updated every day. Every story names its source.</p>
+  <div class="warch" id="warch" hidden>From the archive · <span id="warchd"></span> · <a href="./#good" id="wtoday">Back to today →</a></div>
+  <div class="wpager" id="wpager" aria-label="Earlier days"></div>
+  <div class="ts" id="wts" aria-roledescription="carousel" hidden></div>
+  <div class="gn" id="gn">
+    <div class="gcard rv"><span class="kick">Seattle · Pacific Northwest</span><h3>Seattle funds Black history and culture projects</h3><p>In June 2026 the Neighborhood Matching Fund backed community projects including the Black and Tan Musical on the Jackson Street Corridor and the civil rights era ($50,000), a free Black Arts West Alumni Association exhibition on Black theater history in the Northwest ($32,000), and two Juneteenth celebrations. <a href="https://frontporch.seattle.gov/2026/06/23/community-led-projects-across-seattle-receive-nearly-1-million-through-neighborhood-matching-fund/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: City of Seattle →</a></p></div>
+    <div class="gcard rv"><span class="kick">Washington State</span><h3>A Black-led fund investing in Black-led organizations</h3><p>The Black Future Co-op Fund, Washington's Black-led philanthropy co-founded by State Senator Twina Nobles and Angela Jones, has committed more than $8 million since 2020, including $2 million to 20 Black-led arts and education groups in its third round of "We See You" grants. <a href="https://seattlemedium.com/black-future-co-op-fund-invests-2m-in-black-led-arts-and-education-organizations" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: The Seattle Medium →</a></p></div>
+    <div class="gcard rv"><span class="kick">Nationwide · Financial wellness</span><h3>A community passing $1.1 billion in net worth</h3><p>Melanin Money, the financial education platform founded by Carter Cofield and George Acheampong, announced at Wealth Weekend 2026 in Atlanta that its members passed $1.1 billion in collective audited net worth. It's also building MMvestED in U to give HBCU students financial education and funded investment accounts. <a href="https://www.blackenterprise.com/melanin-money-billion-community-wealth/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: Black Enterprise →</a></p></div>
+    <div class="gcard rv"><span class="kick">Nationwide · Tech &amp; AI</span><h3>100 Black Men brings AI and financial literacy to its chapters</h3><p>100 Black Men of America, with more than 10,000 members reaching over 125,000 young people a year, became a founding partner of Operation HOPE's HOPE AI initiative, mobilizing mentors to teach inclusive financial and AI literacy. <a href="https://100blackmen.org/100-black-men-of-america-inc-joins-national-hope-ai-initiative-to-advance-inclusive-financial-and-ai-literacy-across-underserved-communities/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: 100 Black Men of America →</a></p></div>
+    <div class="gcard rv"><span class="kick">Seattle · Programs</span><h3>Youth, business and housing programs at the Urban League</h3><p>From the Youth Maritime Program and Summer University to the Black Business Directory, homeownership support and construction trades training, the Urban League of Metropolitan Seattle has programs for every stage of life. <a href="#ulms" style="color:#22915a;font-weight:700">Read our story →</a></p></div>
+    <div class="gcard rv"><span class="kick">Share yours</span><h3>Have good news?</h3><p>Tell us about a win in your community. <a href="mailto:kerry@ufamily.org?subject=Good%20news%20for%20UFamily.org" style="color:#22915a;font-weight:700">Send it to us →</a></p></div></div>
 </div></section>
 
 <section class="feat" id="top"><div class="wrap">
@@ -465,19 +534,6 @@
   <div class="sh"><i></i><h2>Upcoming Community Events</h2><span class="bar"></span><a href="#top">All events →</a></div>
   <div class="ue-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,400px));justify-content:center">
     <article class="ev2 rv">
-      <div class="fl" data-img="next-gen-first-friday-dec4-flyer.jpg"><img src="next-gen-first-friday-dec4-flyer.jpg" alt="First Friday The Next Gen flyer: Friday Dec 4, 7 to 10 PM at Edison Square, 5415 South Tacoma Way" style="object-position:50% 0%"><div class="date">DEC<b>4</b></div></div>
-      <div class="body">
-        <span class="kick">Youth empowerment · Violence prevention</span>
-        <h3>First Friday: The Next Gen live music showcase</h3>
-        <ul><li>Friday, December 4, 2026 · 7–10 PM</li><li>Edison Square · 5415 South Tacoma Way, Tacoma</li><li>Free admission · all ages</li></ul>
-        <details><summary>Read more</summary>
-          <p>The Next Gen is a free, all-ages concert lifting up young local talent, built around youth empowerment and violence prevention: giving the next generation a stage, a positive night out and a community that shows up for them.</p>
-          <p>Hosted by Talk Wit Zi, with food by Radnor's, a full bar, raffle prizes and more. Presented with Edison Live, Krownless Kings, Krownless Kids, Get To Know EM (GTKE), Edison Square and UFamily.org.</p>
-        </details>
-        <div class="acts"><a class="btn line2" href="https://maps.apple.com/?q=5415+South+Tacoma+Way,+Tacoma,+WA" target="_blank" rel="noopener">Directions</a></div>
-      </div>
-    </article>
-    <article class="ev2 rv">
       <div class="fl" data-img="paint-drip-dec19-flyer.jpg"><img src="paint-drip-dec19-flyer.jpg" alt="Paint Drip and Trap Hits flyer: Saturday Dec 19, 7 to 11 PM at The Poet, Tacoma"><div class="date">DEC<b>19</b></div></div>
       <div class="body">
         <span class="kick">Official UFamily.org fundraiser · 21+</span>
@@ -517,7 +573,20 @@
     <div class="gig rv"><img src="svc-gig2.jpg" alt="Faceless YouTube or AI promo video" loading="lazy"><div class="tx"><h4>Faceless YouTube or AI promo video</h4><span class="from">From $75</span><p style="margin:0;color:var(--muted);font-size:14.5px;line-height:1.55">A promo, intro or faceless video for your brand or channel.</p><a class="go" href="https://www.fiverr.com/kerrywilliam262/make-a-custom-intro-or-outro-video-for-you-youtube-channel" target="_blank" rel="noopener">Order on Fiverr →</a></div></div>
     <div class="gig rv"><img src="svc-gig3.jpg" alt="Event flyer + promo video" loading="lazy"><div class="tx"><h4>Event flyer + promo video</h4><span class="from">From $40</span><p style="margin:0;color:var(--muted);font-size:14.5px;line-height:1.55">Flyers and short promo videos for nonprofits, businesses and events.</p><a class="go" href="https://www.fiverr.com/kerrywilliam262/design-flyers-and-graphics-for-marketing-business-or-events" target="_blank" rel="noopener">Order on Fiverr →</a></div></div>
   </div>
-  <p class="fine">Studio rentals and Fiverr services are provided and billed by Kerry Williams Worldwide LLC, a separate company from Universal Family Connections (UFamily.org). Prices may change; the booking or Fiverr page shows the final price.</p>
+  <div class="cbad rv" id="coloring-books">
+    <div class="covers">
+      <a href="https://www.amazon.com/dp/B0GX2X77FK" target="_blank" rel="noopener"><img src="zuri-book-1.jpg" alt="Cover of Zuri's Sold-Out Stand, a Money Making Coloring Book" loading="lazy" width="150" height="196"></a>
+      <a href="https://www.amazon.com/s?k=Zuri%27s+Paint-a-Tee+Shop+coloring+book" target="_blank" rel="noopener"><img src="zuri-book-2.jpg" alt="Cover of Zuri's Paint-a-Tee Shop, a Money Making Coloring Book" loading="lazy" width="122" height="159"></a>
+    </div>
+    <div>
+      <span class="lab">From our founder · New on Amazon</span>
+      <h3>Money Making Coloring Books</h3>
+      <p>It's never too early to teach your kids about financial wellness. In <i>Zuri's Sold-Out Stand</i>, 11-year-old Zuri and her little brother Tre use their own savings to run a concession stand, double their money, then save, invest and give.</p>
+      <div class="meta">Paperback · Ages 13 and under · <b>$9.99</b></div>
+      <div class="acts"><a class="b1" href="https://www.amazon.com/dp/B0GX2X77FK" target="_blank" rel="noopener">Get Book 1 on Amazon →</a><a class="b2" href="https://www.amazon.com/s?k=Zuri%27s+Paint-a-Tee+Shop+coloring+book" target="_blank" rel="noopener">Book 2: Zuri's Paint-a-Tee Shop</a></div>
+    </div>
+  </div>
+  <p class="fine">Studio rentals and Fiverr services are provided and billed by Kerry Williams Worldwide LLC, a separate company from Universal Family Connections (UFamily.org). The Money Making Coloring Books are sold on Amazon by Kerry Williams, not by UFamily.org. Prices may change; the booking, Fiverr or Amazon page shows the final price.</p>
 </div></section>
 
 <section class="recap" id="fwcc26"><div class="wrap">
@@ -555,10 +624,9 @@
   <div class="grid">
     <a class="lead rv" href="#fwcc26"><img src="fwcc26-02-kenny-williams-goldhouse.jpg" alt="Speaker at the 2nd Annual FWCC" style="object-position:50% 35%"><div class="cap"><span class="kick" style="color:var(--gold2)">Recap · FWCC 2026</span><h3 class="hd">Thank you, Tacoma: the 2nd Annual Financial Wellness Community Convention</h3><p>Real conversations about building generational wealth, sponsored by First Citizens Bank. See the photos.</p></div></a>
     <div class="list">
-      <a class="li rv" href="#events"><div class="n">1</div><div><span class="kick" style="color:#7b5cc4">Fri, Dec 4 · All ages</span><h4>First Friday: The Next Gen live music showcase at Edison Square</h4></div><div class="th"><img src="next-gen-first-friday-dec4-flyer.jpg" alt="" style="object-position:50% 0"></div></a>
-      <a class="li rv" href="#ulms"><div class="n">2</div><div><span class="kick" style="color:#22915a">Seattle · Dec 1</span><h4>The Urban League of Metropolitan Seattle's 25th Annual Breakfast with Kamala Harris</h4></div><div class="th flyer"></div></a>
-      <a class="li rv" href="#events"><div class="n">3</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: tickets on Give Lively</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
-      <a class="li rv" href="#vision"><div class="n">4</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th cpt"></div></a>
+      <a class="li rv" href="#ulms"><div class="n">1</div><div><span class="kick" style="color:#22915a">Seattle · Dec 1</span><h4>The Urban League of Metropolitan Seattle's 25th Annual Breakfast with Kamala Harris</h4></div><div class="th flyer"></div></a>
+      <a class="li rv" href="#events"><div class="n">2</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: tickets on Give Lively</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
+      <a class="li rv" href="#vision"><div class="n">3</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th cpt"></div></a>
     </div>
   </div>
 </div></section>
@@ -584,17 +652,6 @@
       <div class="acts"><a class="btn gold" href="mailto:kerry@ufamily.org?subject=Organization%20nomination">Nominate an organization</a></div>
     </div>
   </div>
-</div></section>
-
-<section class="good" id="good"><div class="wrap">
-  <div class="sh"><i></i><h2 style="color:var(--navy)">Good News</h2><span class="bar"></span></div>
-  <div class="gn">
-    <div class="gcard rv"><span class="kick">Seattle · Pacific Northwest</span><h3>Seattle funds Black history and culture projects</h3><p>In June 2026 the Neighborhood Matching Fund backed community projects including the Black and Tan Musical on the Jackson Street Corridor and the civil rights era ($50,000), a free Black Arts West Alumni Association exhibition on Black theater history in the Northwest ($32,000), and two Juneteenth celebrations. <a href="https://frontporch.seattle.gov/2026/06/23/community-led-projects-across-seattle-receive-nearly-1-million-through-neighborhood-matching-fund/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: City of Seattle →</a></p></div>
-    <div class="gcard rv"><span class="kick">Washington State</span><h3>A Black-led fund investing in Black-led organizations</h3><p>The Black Future Co-op Fund, Washington's Black-led philanthropy co-founded by State Senator Twina Nobles and Angela Jones, has committed more than $8 million since 2020, including $2 million to 20 Black-led arts and education groups in its third round of "We See You" grants. <a href="https://seattlemedium.com/black-future-co-op-fund-invests-2m-in-black-led-arts-and-education-organizations" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: The Seattle Medium →</a></p></div>
-    <div class="gcard rv"><span class="kick">Nationwide · Financial wellness</span><h3>A community passing $1.1 billion in net worth</h3><p>Melanin Money, the financial education platform founded by Carter Cofield and George Acheampong, announced at Wealth Weekend 2026 in Atlanta that its members passed $1.1 billion in collective audited net worth. It's also building MMvestED in U to give HBCU students financial education and funded investment accounts. <a href="https://www.blackenterprise.com/melanin-money-billion-community-wealth/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: Black Enterprise →</a></p></div>
-    <div class="gcard rv"><span class="kick">Nationwide · Tech &amp; AI</span><h3>100 Black Men brings AI and financial literacy to its chapters</h3><p>100 Black Men of America, with more than 10,000 members reaching over 125,000 young people a year, became a founding partner of Operation HOPE's HOPE AI initiative, mobilizing mentors to teach inclusive financial and AI literacy. <a href="https://100blackmen.org/100-black-men-of-america-inc-joins-national-hope-ai-initiative-to-advance-inclusive-financial-and-ai-literacy-across-underserved-communities/" target="_blank" rel="noopener" style="color:#22915a;font-weight:700">Source: 100 Black Men of America →</a></p></div>
-    <div class="gcard rv"><span class="kick">Seattle · Programs</span><h3>Youth, business and housing programs at the Urban League</h3><p>From the Youth Maritime Program and Summer University to the Black Business Directory, homeownership support and construction trades training, the Urban League of Metropolitan Seattle has programs for every stage of life. <a href="#ulms" style="color:#22915a;font-weight:700">Read our story →</a></p></div>
-    <div class="gcard rv"><span class="kick">Share yours</span><h3>Have good news?</h3><p>Tell us about a win in your community. <a href="mailto:kerry@ufamily.org?subject=Good%20news%20for%20UFamily.org" style="color:#22915a;font-weight:700">Send it to us →</a></p></div></div>
 </div></section>
 
 <section class="watch dark" id="watch"><div class="wrap">
@@ -643,7 +700,7 @@
 
 <footer><div class="wrap">
   <div><a class="logo" href="#top" style="color:var(--ink)">UFAMILY<span>.org</span><small>THE FUTURE OF AMERICA</small></a><p style="max-width:320px;line-height:1.7;margin-top:16px">Universal Family Connections is a 501(c)(3) nonprofit in Tacoma, Washington.</p></div>
-  <div><h4>News</h4><a href="#fwcc26">FWCC 2026 recap</a><a href="#latest">Latest</a><a href="#tech">Tech &amp; Future</a><a href="#good">Good News</a></div>
+  <div><h4>News</h4><a href="#fwcc26">FWCC 2026 recap</a><a href="#latest">Latest</a><a href="#tech">Tech &amp; Future</a><a href="#good">Community Wins</a></div>
   <div><h4>Community</h4><a href="#spot">Organization Spotlight</a><a href="#connect">Leaders Connect</a><a href="#connect">Submit a story</a><a href="#services">Book &amp; Hire</a></div>
   <div><h4>UFamily.org</h4><a href="#programs">Programs</a><a href="#events">Events</a><a href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Donate</a><a href="mailto:kerry@ufamily.org">Contact</a><a href="tel:+12533003285">(253) 300-3285</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div>
   <div><h4>Follow</h4><a href="https://facebook.com/UFCorg" target="_blank" rel="noopener">Facebook</a></div>
@@ -652,8 +709,63 @@
 
 <div class="lb" id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
 
+<script src="wins.js"></script>
+<script src="wins-editions/list.js"></script>
 <script>
   const shot = /shot/.test(location.search);
+  // Community Wins: today's edition from wins.js; ?w=YYYY-MM-DD shows an earlier day from wins-editions/
+  (() => {
+    const gn = document.getElementById('gn'); if (!gn) return;
+    const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+    const share = '<div class="gcard"><span class="kick">Share yours</span><h3>Have good news?</h3><p>Tell us about a win in your community. <a href="mailto:kerry@ufamily.org?subject=Good%20news%20for%20UFamily.org" style="color:#22915a;font-weight:700">Send it to us →</a></p></div>';
+    const bgs = ['#0f4a33', '#1d3d6b', '#3b1450', '#6b2a5a', '#4a1230', '#0f4a4a'];
+    function drawShow(live, isArchive, ed) {
+      const box = document.getElementById('wts'); if (!box) return false;
+      const slides = live.map((s, i) => {
+        const ext = !s.local;
+        const cta = s.local ? 'Read our story →' : 'Read on ' + esc(s.source) + ' →';
+        const isNew = !isArchive && s.added === ed.edition ? '<span class="new">NEW TODAY</span>' : '';
+        const pic = s.img ? '<img class="tsi' + (s.logo ? ' logo' : '') + '" src="' + esc(s.img) + '" alt="' + esc(s.imgAlt || '') + '" loading="lazy">' : '<div class="tsg">' + esc(s.big || '') + '</div>';
+        const src = (s.local ? '' : 'Source: ' + esc(s.source) + (s.date ? ' · ' + esc(s.date) : '')) + (s.credit ? (s.local ? '' : ' · ') + esc(s.credit) : '');
+        return '<a class="tsl' + (s.img ? ' pic' : '') + '" href="' + esc(s.url) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') +
+          ' style="--bg:linear-gradient(135deg,' + bgs[i % bgs.length] + ' 0%,#0a1a33 70%)">' + pic +
+          '<div class="tsc"><span class="kick">' + esc(s.kick) + '</span>' + isNew + '<h3>' + esc(s.title) + '</h3><p>' + esc(s.text) + '</p>' +
+          (src ? '<span class="src">' + src + '</span>' : '') + '<span class="tsgo">' + cta + '</span></div></a>';
+      });
+      slides.push('<a class="tsl" href="mailto:kerry@ufamily.org?subject=Good%20news%20for%20UFamily.org" style="--bg:linear-gradient(135deg,#6b4a12 0%,#0a1a33 70%)"><div class="tsg">You?</div><div class="tsc"><span class="kick">Share yours</span><h3>Have good news?</h3><p>Tell us about a win in your community. We feature nonprofit and community work every day, and every story names its source.</p><span class="tsgo">Send it to us →</span></div></a>');
+      box.innerHTML = slides.join('') + '<div class="tsnav"><button class="tsp" aria-label="Previous win">‹</button><div class="tsdots"></div><button class="tsn" aria-label="Next win">›</button></div>';
+      box.hidden = false; gn.style.display = 'none';
+      slideshow(box, 'Win');
+      return true;
+    }
+    function draw(ed, isArchive) {
+      if (!ed || !ed.stories) return;
+      const live = ed.stories.filter(s => !s.removed);
+      const d0 = document.getElementById('wday'); if (d0 && ed.updated) d0.textContent = ed.updated;
+      const ar0 = document.getElementById('warch'); if (ar0) { ar0.hidden = !isArchive; if (isArchive) document.getElementById('warchd').textContent = ed.updated || ed.edition; }
+      if (drawShow(live, isArchive, ed)) return;
+      gn.innerHTML = live.map(s => {
+        const ext = !s.local, link = esc(s.url);
+        const src = s.local ? 'Read our story →' : 'Source: ' + esc(s.source) + (s.date ? ' <small>· ' + esc(s.date) + '</small>' : '') + ' →';
+        const isNew = !isArchive && s.added === ed.edition ? '<span class="new">NEW TODAY</span>' : '';
+        return '<div class="gcard"><span class="kick">' + esc(s.kick) + '</span>' + isNew + '<h3>' + esc(s.title) + '</h3><p>' + esc(s.text) +
+          '<a class="src" href="' + link + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + src + '</a></p></div>';
+      }).join('') + share;
+      const d = document.getElementById('wday'); if (d && ed.updated) d.textContent = ed.updated;
+      const ar = document.getElementById('warch'); if (ar) { ar.hidden = !isArchive; if (isArchive) document.getElementById('warchd').textContent = ed.updated || ed.edition; }
+    }
+    const days = window.UF_WINS_DAYS || [], want = new URLSearchParams(location.search).get('w');
+    const today = window.UF_WINS && window.UF_WINS.edition;
+    const pg = document.getElementById('wpager');
+    if (pg && days.length > 1) pg.innerHTML = days.map((x, i) => '<a href="' + (x.date === today ? '?' : '?w=' + x.date) + '#good" class="' + ((want ? x.date === want : x.date === today) ? 'on' : '') + '">' + (i === 0 ? 'Today' : esc(x.label)) + '</a>').join('');
+    if (want && want !== today && /^\d{4}-\d{2}-\d{2}$/.test(want) && days.some(x => x.date === want)) {
+      const keep = window.UF_WINS, sc = document.createElement('script');
+      sc.src = 'wins-editions/' + want + '.js';
+      sc.onload = () => { const old = window.UF_WINS; window.UF_WINS = keep; draw(old, true); };
+      sc.onerror = () => draw(keep, false);
+      document.body.appendChild(sc);
+    } else draw(window.UF_WINS, false);
+  })();
   // today's date in the top strip
   try { document.getElementById('today').textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }); } catch (e) {}
   // ticker loops seamlessly: repeat the items once
@@ -684,16 +796,20 @@ document.addEventListener('click', e => {
   // Top Stories slideshow: auto-advance, arrows, dots, swipe
   (() => {
     const box = document.getElementById('ts'); if (!box) return;
-    const ss = [...box.querySelectorAll('.tsl')], dd = document.getElementById('tsdots'); let c = 0, t;
     const day = document.getElementById('tsday'); if (day) day.textContent = new Date().toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric' });
-    ss.forEach((_, i) => { const b = document.createElement('button'); b.setAttribute('aria-label', 'Story ' + (i + 1)); b.onclick = () => go(i, true); dd.appendChild(b); });
+    slideshow(box, 'Story');
+  })();
+  // shared by Top Stories and Community Wins
+  function slideshow(box, label) {
+    const ss = [...box.querySelectorAll('.tsl')], dd = box.querySelector('.tsdots'); let c = 0, t;
+    ss.forEach((_, i) => { const b = document.createElement('button'); b.setAttribute('aria-label', label + ' ' + (i + 1)); b.onclick = () => go(i, true); dd.appendChild(b); });
     function go(i, user){ c = (i + ss.length) % ss.length; ss.forEach((s, k) => s.classList.toggle('on', k === c)); [...dd.children].forEach((d, k) => d.classList.toggle('on', k === c)); if (user) { clearInterval(t); start(); } }
     function start(){ if (!shot && !matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(() => go(c + 1), 6000); }
     box.querySelector('.tsp').onclick = () => go(c - 1, true); box.querySelector('.tsn').onclick = () => go(c + 1, true);
     let x0 = null; box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive:true });
     box.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { e.preventDefault(); go(c + (dx < 0 ? 1 : -1), true); } x0 = null; });
-    go(shot ? (+new URLSearchParams(location.search).get('slide') || 0) : 0); start();
-  })();
+    go(shot ? (+new URLSearchParams(location.search).get(label === 'Win' ? 'wslide' : 'slide') || 0) : 0); start();
+  }
   // close the phone menu after a link is tapped
   document.querySelectorAll('#mast nav a').forEach(a => a.addEventListener('click', () => document.getElementById('mast').classList.remove('open')));
   // reveal on scroll
