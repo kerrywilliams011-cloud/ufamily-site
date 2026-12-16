@@ -123,6 +123,16 @@
 .ev2 .acts{ display:flex; gap:10px; flex-wrap:wrap; margin-top:auto; padding-top:6px; }
 .ev2 .btn.line2{ border:1px solid var(--navy); color:var(--navy); background:transparent; }
 .lb video{ max-width:100%; max-height:100%; border-radius:6px; }
+/* FWCC 2026 full episode (added 2026-12-15) */
+.fwv{ margin-bottom:28px; position:relative; scroll-margin-top:90px; }
+.fwv .scr{ position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; border:2px solid var(--gold2); background:#000; }
+.fwv iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.fwv h3{ font-family:var(--serif); font-size:clamp(20px,2vw,27px); margin:22px 0 12px; }
+.fwv .who{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.fwv button{ display:flex; gap:14px; align-items:center; text-align:left; padding:12px 14px; min-height:60px; border-radius:8px; border:1px solid rgba(232,207,138,.35); background:rgba(232,207,138,.06); color:var(--ink); font:inherit; cursor:pointer; }
+.fwv button:hover,.fwv button:focus-visible{ background:rgba(232,207,138,.18); }
+.fwv button i{ font-style:normal; font-weight:700; color:var(--gold2); min-width:44px; } .fwv button b{ display:block; font-size:15px; } .fwv button small{ color:var(--muted); font-size:12.5px; }
+@media (max-width:900px){ .fwv .who{ grid-template-columns:1fr 1fr; } } @media (max-width:600px){ .fwv .who{ grid-template-columns:1fr; } }
 /* FWCC 2026 recap (added 2026-11-22 from Kerry's photos) */
 .recap{ background:linear-gradient(180deg,#07142a 0%, #0a1a33 100%); color:var(--ink); padding:70px 0 80px; position:relative; overflow:hidden; }
 .recap::before{ content:'FWCC'; position:absolute; right:-2%; top:-40px; font-family:var(--serif); font-weight:800; font-size:clamp(140px,22vw,340px); color:rgba(232,207,138,.05); letter-spacing:-.02em; pointer-events:none; }
@@ -458,9 +468,9 @@
   <span>Book our Downtown Tacoma photo, video &amp; podcast studio from $55/hour · video editing &amp; design on Fiverr from $40</span>
   <span>Thank you, First Citizens Bank, for sponsoring the 2nd Annual FWCC · shout-out to Sharonda Barner</span>
   <span>Seattle: the Urban League of Metropolitan Seattle celebrated its 25th Annual Breakfast with Kamala Harris on Dec 1</span>
-  <span>Good News: Melanin Money members pass $1.1 billion in net worth</span>
+  <span>Top Stories: Melanin Money members pass $1.1 billion in net worth</span>
   <span>TV: "The Drop: A Snowfall Saga" renewed for Season 2 on FX and Hulu</span>
-  <span>Paint Drip &amp; Trap Hits · Dec 19 · The Poet, Tacoma · tickets on Give Lively</span>
+  <span>Paint Drip &amp; Trap Hits · Dec 19 · The Poet, Tacoma · $10 entry fee at the door</span>
   <span>Help raise $500,000 for Phase 1 of the U FAMILY Community Technology &amp; Resource Center</span>
   <span>New every day: Community Wins, positive nonprofit and community work, every story sourced</span>
   <span>Nominate a Black-led organization for our weekly Spotlight</span>
@@ -473,7 +483,7 @@
     <a class="tsl" href="https://thegrio.com/2026/12/01/the-drop-a-snowfall-saga-renewed-season-2-fx-hulu/" target="_blank" rel="noopener" style="--bg:linear-gradient(135deg,#3b1450 0%,#0a1a33 70%)"><div class="tsg">S2</div><div class="tsc"><span class="kick">TV · Tue, Dec 1</span><h3>"The Drop: A Snowfall Saga" is renewed for Season 2</h3><p>FX and Hulu ordered eight more episodes of the Snowfall spinoff. Gail Bean and Isaiah John return as Wanda and Leon, following the rise of West Coast hip-hop in the '90s.</p><span class="tsgo">Read on TheGrio →</span></div></a>
     <a class="tsl" href="https://www.blackenterprise.com/melanin-money-billion-community-wealth/" target="_blank" rel="noopener" style="--bg:linear-gradient(135deg,#0f4a33 0%,#0a1a33 70%)"><div class="tsg">$1.1B</div><div class="tsc"><span class="kick">Financial wellness · Nationwide</span><h3>Melanin Money members pass $1.1 billion in net worth</h3><p>The financial education community is building MMvestED in U to give HBCU students investing accounts.</p><span class="tsgo">Read on Black Enterprise →</span></div></a>
     <a class="tsl" href="https://frontporch.seattle.gov/2026/06/23/community-led-projects-across-seattle-receive-nearly-1-million-through-neighborhood-matching-fund/" target="_blank" rel="noopener" style="--bg:linear-gradient(135deg,#1d3d6b 0%,#0a1a33 70%)"><div class="tsg">PNW</div><div class="tsc"><span class="kick">Seattle · Culture</span><h3>Seattle funds Black history and culture projects</h3><p>The Black and Tan Musical, a Black theater history exhibit and two Juneteenth celebrations.</p><span class="tsgo">Read more →</span></div></a>
-    <a class="tsl" href="#events" style="--bg:linear-gradient(135deg,#6b2a5a 0%,#0a1a33 70%)"><div class="tsg">Dec 19</div><div class="tsc"><span class="kick">UFamily.org · Tacoma · 21+</span><h3>Paint Drip &amp; Trap Hits at The Poet</h3><p>Our paint-and-sip fundraiser. $25 includes your canvas and 1 drink ticket.</p><span class="tsgo">Get the details →</span></div></a>
+    <a class="tsl" href="#events" style="--bg:linear-gradient(135deg,#6b2a5a 0%,#0a1a33 70%)"><div class="tsg">Dec 19</div><div class="tsc"><span class="kick">UFamily.org · Tacoma · 21+</span><h3>Paint Drip &amp; Trap Hits at The Poet</h3><p>Our paint-and-sip fundraiser. $10 entry fee, pay at the door.</p><span class="tsgo">Get the details →</span></div></a>
     <div class="tsnav"><button class="tsp" aria-label="Previous story">‹</button><div class="tsdots" id="tsdots"></div><button class="tsn" aria-label="Next story">›</button></div>
   </div>
 </div></section>
@@ -499,7 +509,7 @@
     <div class="slides" id="slides">
       <div class="slide on"><img src="fwcc26-07-kerry-and-sharonda-barner-first-citizens.jpg" alt="Kerry Williams and Sharonda Barner of First Citizens Bank on stage at the 2nd Annual FWCC" style="object-position:60% 30%"><div class="cap"><div class="kick">Recap · 2nd Annual FWCC · October 18, 2026 · Tacoma</div><h2>Building generational wealth, together.</h2><p>Thank you, First Citizens Bank, for sponsoring the 2nd Annual Financial Wellness Community Convention, and a special shout-out to Sharonda Barner.</p><a class="btn gold" href="#fwcc26">See the recap</a></div></div>
       <div class="slide"><img src="https://i0.wp.com/urbanleague.org/wp-content/uploads/2026/08/25AB-Save-the-Date.jpg?w=900&ssl=1" alt="Save-the-date flyer for the Urban League of Metropolitan Seattle's 25th Annual Breakfast, December 1, 2026" style="object-position:50% 0"><div class="cap"><div class="kick">Community News · Seattle · Tuesday, December 1</div><h2>"Empowerment in Action" with Kamala Harris</h2><p>The Urban League of Metropolitan Seattle marked its 25th Annual Breakfast at the Seattle Convention Center Summit, a sold-out morning for the Pacific Northwest.</p><a class="btn gold" href="#ulms">Read the story</a></div></div>
-      <div class="slide"><video src="paint-drip-promo.mp4" poster="paint-drip-promo-poster.jpg" muted autoplay loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video><div class="cap"><div class="kick">Fundraiser · Saturday, December 19, 2026 · 7–11 PM · The Poet, Tacoma</div><h2>Paint Drip &amp; Trap Hits</h2><p>An official UFamily.org fundraiser: a paint-and-sip night with a trap and R&amp;B soundtrack. $25 includes your paint canvas and 1 drink ticket. 21+, valid photo ID required.</p><a class="btn gold" href="https://secure.givelively.org/event/universal-family-connections/paint-drip-and-trap-hits-paint-sip-vibe" target="_blank" rel="noopener">Get tickets</a></div></div>
+      <div class="slide"><video src="paint-drip-promo.mp4" poster="paint-drip-promo-poster.jpg" muted autoplay loop playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video><div class="cap"><div class="kick">Fundraiser · Saturday, December 19, 2026 · 7–11 PM · The Poet, Tacoma</div><h2>Paint Drip &amp; Trap Hits</h2><p>An official UFamily.org fundraiser: a paint-and-sip night with a trap and R&amp;B soundtrack. $10 entry fee, pay at the door. 21+, valid photo ID required.</p><a class="btn gold" href="#events">Get the details</a></div></div>
       <div class="slide"><div class="tile cpt" role="img" aria-label="Concept picture of the inside of the future U FAMILY Technology &amp; Resource Center"></div><span class="cnote">Concept picture</span><div class="cap"><div class="kick">Capital campaign · Phase 1</div><h2>Help us raise $500,000 for land in Tacoma.</h2><p>The future U FAMILY Community Technology &amp; Resource Center: a place designed to uplift, connect and empower our community. Five-year vision, complete by 2030.</p><a class="btn gold" href="https://secure.givelively.org/donate/universal-family-connections" target="_blank" rel="noopener">Invest in Phase 1</a></div></div>
       <div class="slide"><img src="fwcc-2027-artwork-no-text.jpg" alt="Community convention hall" style="object-position:50% 30%"><div class="cap"><div class="kick">3rd Annual · Coming in 2027</div><h2>Financial Wellness Community Convention</h2><p>Workshops, resources and community for families building financial wellness and generational wealth. Details coming soon.</p><a class="btn gold" href="#news">Get the first announcement</a></div></div>
       <div class="dots" id="dots"></div>
@@ -538,11 +548,11 @@
       <div class="body">
         <span class="kick">Official UFamily.org fundraiser · 21+</span>
         <h3>Paint Drip &amp; Trap Hits: a paint &amp; sip experience</h3>
-        <ul><li>Saturday, December 19, 2026 · 7–11 PM</li><li>The Poet · 202 St Helens Ave (also via 203 Tacoma Ave S), Tacoma</li><li>$25 paint ticket: canvas + 1 drink ticket · $15 no-paint entry</li></ul>
+        <ul><li>Saturday, December 19, 2026 · 7–11 PM</li><li>The Poet · 202 St Helens Ave (also via 203 Tacoma Ave S), Tacoma</li><li>$10 entry fee · pay at the door</li></ul>
         <details><summary>Read more</summary>
           <p>Paint, drinks, trap and R&amp;B hits, and good vibes. Grab your crew for a paint-and-sip night at The Poet in downtown Tacoma, an official UFamily.org fundraiser. 21+ event, valid photo ID required.</p>
         </details>
-        <div class="acts"><a class="btn gold" href="https://secure.givelively.org/event/universal-family-connections/paint-drip-and-trap-hits-paint-sip-vibe" target="_blank" rel="noopener">Get tickets</a><a class="btn line2" href="#" data-video="paint-drip-promo.mp4">▶ Watch the promo</a></div>
+        <div class="acts"><a class="btn gold" href="#" data-video="paint-drip-promo.mp4">▶ Watch the promo</a></div>
       </div>
     </article>
   </div>
@@ -598,6 +608,11 @@
     </div>
     <a class="btn ghost" href="#news">Be first to hear about 2027 →</a>
   </div>
+  <div class="fwv" id="fwccvid">
+    <div class="scr"><iframe id="fwccplay" src="https://www.youtube-nocookie.com/embed/8VcE_UUfDaE?rel=0" title="2nd Annual Financial Wellness Community Convention, full episode" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <h3>Jump to a presenter</h3>
+    <div class="who"><button type="button" data-t="46"><i>0:46</i><span><b>Sharonda Barner</b><small>First Citizens Bank</small></span></button><button type="button" data-t="112"><i>1:52</i><span><b>The Black Collective</b><small>Libby Williams, Marcus Cullen</small></span></button><button type="button" data-t="247"><i>4:07</i><span><b>Josh Jordan</b><small>The Black Collective</small></span></button><button type="button" data-t="371"><i>6:11</i><span><b>Zakiya Nicole</b><small>HR Information</small></span></button><button type="button" data-t="581"><i>9:41</i><span><b>Kerry Williams</b><small>Founder, UFamily.org</small></span></button><button type="button" data-t="732"><i>12:12</i><span><b>Roxy Magno</b><small>Krownless Kids</small></span></button><button type="button" data-t="962"><i>16:02</i><span><b>Stephen Whitmore</b><small>WSECU</small></span></button><button type="button" data-t="1197"><i>19:57</i><span><b>Jermane Easterlin</b><small>The AI Institute for Life Improvement</small></span></button><button type="button" data-t="1541"><i>25:41</i><span><b>Kenneth Williams</b><small>Gold House Realty</small></span></button></div>
+  </div>
   <div class="mosaic" id="mosaic">
     <figure class="hero rv"><img src="fwcc26-07-kerry-and-sharonda-barner-first-citizens.jpg" alt="Kerry Williams and Sharonda Barner on stage" style="object-position:62% 35%"><figcaption><b>Kerry Williams, UFamily.org CEO, with Sharonda Barner of First Citizens Bank</b></figcaption></figure>
     <figure class="tall rv"><img src="fwcc26-02-kenny-williams-goldhouse.jpg" alt="Speaker at the podium" style="object-position:50% 35%"><figcaption>Kenny Williams · GoldHouse Real Estate</figcaption></figure>
@@ -625,7 +640,7 @@
     <a class="lead rv" href="#fwcc26"><img src="fwcc26-02-kenny-williams-goldhouse.jpg" alt="Speaker at the 2nd Annual FWCC" style="object-position:50% 35%"><div class="cap"><span class="kick" style="color:var(--gold2)">Recap · FWCC 2026</span><h3 class="hd">Thank you, Tacoma: the 2nd Annual Financial Wellness Community Convention</h3><p>Real conversations about building generational wealth, sponsored by First Citizens Bank. See the photos.</p></div></a>
     <div class="list">
       <a class="li rv" href="#ulms"><div class="n">1</div><div><span class="kick" style="color:#22915a">Seattle · Dec 1</span><h4>The Urban League of Metropolitan Seattle's 25th Annual Breakfast with Kamala Harris</h4></div><div class="th flyer"></div></a>
-      <a class="li rv" href="#events"><div class="n">2</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: tickets on Give Lively</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
+      <a class="li rv" href="#events"><div class="n">2</div><div><span class="kick" style="color:var(--org)">Sat, Dec 19 · 21+</span><h4>Paint Drip &amp; Trap Hits at The Poet: $10 entry fee at the door</h4></div><div class="th"><img src="paint-drip-promo-poster.jpg" alt=""></div></a>
       <a class="li rv" href="#vision"><div class="n">3</div><div><span class="kick" style="color:var(--gold)">Capital campaign</span><h4>Help us raise $500,000 for land for the U FAMILY Community Technology &amp; Resource Center</h4></div><div class="th cpt"></div></a>
     </div>
   </div>
@@ -783,6 +798,8 @@
   }
   sides.forEach(s => s.onclick = () => show(+s.dataset.i, true));
   show(shot ? (+new URLSearchParams(location.search).get('feat') || 0) : 0);
+  // FWCC episode: jump to a presenter
+  document.querySelectorAll('#fwccvid button').forEach(b => b.onclick = () => { document.getElementById('fwccplay').src = 'https://www.youtube-nocookie.com/embed/8VcE_UUfDaE?rel=0&autoplay=1&start=' + b.dataset.t; document.getElementById('fwccvid').scrollIntoView({ behavior:'smooth', block:'start' }); });
   // photo lightbox for the FWCC recap
 const lb = document.getElementById('lb');
 function openLb(html) { lb.innerHTML = html; lb.classList.add('on'); }
